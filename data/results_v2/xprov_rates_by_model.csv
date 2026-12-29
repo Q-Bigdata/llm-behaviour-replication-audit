@@ -1,0 +1,9 @@
+model,developer,reasoning,claims,c2,rate,reversal,scored_pct
+claude-opus-5-5,Anthropic,adaptive,22,10,45.5,5,
+claude-sonnet-5-5,Anthropic,adaptive,22,8,36.4,5,
+claude-haiku-5-5,Anthropic,off,19,9,47.4,5,
+gpt-6.2-sol,OpenAI,low,22,7,31.8,5,99.8
+gpt-6.1-terra,OpenAI,off,22,8,36.4,4,99.9
+gpt-6-luna,OpenAI,off,22,7,31.8,2,97.7
+gemini-4-neon,Google,low,22,10,45.5,3,100.0
+gemini-4-hydrogen,Google,low,22,9,40.9,3,100.0

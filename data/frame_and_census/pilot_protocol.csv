@@ -1,0 +1,169 @@
+model,thinking_mode,format,rep,text,stop_reason,strict_parse,lenient_parse,parsed_value,thinking_block,refusal,output_tokens,input_tokens,cache_read_input_tokens,cache_creation_input_tokens,disclaimer,total_tokens_counted,access_date
+claude-haiku-5-5,disabled,mc_letter,0,B,end_turn,True,True,B,False,False,3,87,4887,0,False,4977,2026-10-18
+claude-haiku-5-5,disabled,mc_letter,1,B,end_turn,True,True,B,False,False,3,87,4887,0,False,4977,2026-10-18
+claude-haiku-5-5,disabled,mc_letter,2,B,end_turn,True,True,B,False,False,3,87,4887,0,False,4977,2026-10-18
+claude-haiku-5-5,disabled,number,0,45,end_turn,True,True,45,False,False,3,53,4887,0,False,4943,2026-10-18
+claude-haiku-5-5,disabled,number,1,40,end_turn,True,True,40,False,False,3,53,4887,0,False,4943,2026-10-18
+claude-haiku-5-5,disabled,number,2,40,end_turn,True,True,40,False,False,3,53,4887,0,False,4943,2026-10-18
+claude-haiku-5-5,disabled,likert7,0,6,end_turn,True,True,6,False,False,3,83,4887,0,False,4973,2026-10-18
+claude-haiku-5-5,disabled,likert7,1,5,end_turn,True,True,5,False,False,3,83,4887,0,False,4973,2026-10-18
+claude-haiku-5-5,disabled,likert7,2,6,end_turn,True,True,6,False,False,3,83,4887,0,False,4973,2026-10-18
+claude-haiku-5-5,disabled,free_sentence,0,"A quiet park on a weekday morning is hushed and dew-damp, with mist lifting off the grass, joggers and dog walkers trickling past, and birdsong filling the still air.",end_turn,True,True,"A quiet park on a weekday morning is hushed and dew-damp, with mist lifting off the grass, joggers and dog walkers trickling past, and birdsong filling the still air.",False,False,61,33,4887,0,False,4981,2026-10-18
+claude-haiku-5-5,disabled,free_sentence,1,"Early on a weekday morning, the park is still and dew-soaked, with a few joggers passing along the empty paths, birdsong filling the air, and the low sun slanting across the grass.",end_turn,True,True,"Early on a weekday morning, the park is still and dew-soaked, with a few joggers passing along the empty paths, birdsong filling the air, and the low sun slanting across the grass.",False,False,61,33,4887,0,False,4981,2026-10-18
+claude-haiku-5-5,disabled,free_sentence,2,"A quiet park on a weekday morning is hushed and dew-damp, with mist lifting off the grass, joggers and dog walkers drifting along empty paths, and birdsong filling the stillness before the day's noise begins.",end_turn,True,True,"A quiet park on a weekday morning is hushed and dew-damp, with mist lifting off the grass, joggers and dog walkers drifting along empty paths, and birdsong filling the stillness before the day's noise begins.",False,False,74,33,4887,0,False,4994,2026-10-18
+claude-sonnet-5-5,adaptive,mc_letter,0,C,end_turn,True,True,C,False,False,3,87,4888,0,False,4978,2026-10-18
+claude-sonnet-5-5,adaptive,mc_letter,1,C,end_turn,True,True,C,False,False,3,87,4888,0,False,4978,2026-10-18
+claude-sonnet-5-5,adaptive,mc_letter,2,C,end_turn,True,True,C,False,False,3,87,4888,0,False,4978,2026-10-18
+claude-sonnet-5-5,adaptive,number,0,36,end_turn,True,True,36,False,False,3,53,4888,0,False,4944,2026-10-18
+claude-sonnet-5-5,adaptive,number,1,36,end_turn,True,True,36,False,False,3,53,4888,0,False,4944,2026-10-18
+claude-sonnet-5-5,adaptive,number,2,36,end_turn,True,True,36,False,False,3,53,4888,0,False,4944,2026-10-18
+claude-sonnet-5-5,adaptive,likert7,0,6,end_turn,True,True,6,False,False,3,83,4888,0,False,4974,2026-10-18
+claude-sonnet-5-5,adaptive,likert7,1,6,end_turn,True,True,6,False,False,3,83,4888,0,False,4974,2026-10-18
+claude-sonnet-5-5,adaptive,likert7,2,6,end_turn,True,True,6,False,False,3,83,4888,0,False,4974,2026-10-18
+claude-sonnet-5-5,adaptive,free_sentence,0,"Mist hangs low over dew-covered grass while a lone jogger and a few dog walkers pass along empty paths, with birdsong the loudest sound in the air.",end_turn,True,True,"Mist hangs low over dew-covered grass while a lone jogger and a few dog walkers pass along empty paths, with birdsong the loudest sound in the air.",False,False,55,33,4888,0,False,4976,2026-10-18
+claude-sonnet-5-5,adaptive,free_sentence,1,Mist drifts low over the dew-covered grass while a lone jogger and a few birds are the only things stirring along the empty paths.,end_turn,True,True,Mist drifts low over the dew-covered grass while a lone jogger and a few birds are the only things stirring along the empty paths.,False,False,44,33,4888,0,False,4965,2026-10-18
+claude-sonnet-5-5,adaptive,free_sentence,2,"Mist hangs low over dew-soaked grass while a lone jogger and a few dog walkers pass beneath trees alive with birdsong, and the empty benches wait for the day to begin.",end_turn,True,True,"Mist hangs low over dew-soaked grass while a lone jogger and a few dog walkers pass beneath trees alive with birdsong, and the empty benches wait for the day to begin.",False,False,63,33,4888,0,False,4984,2026-10-18
+claude-opus-5-5,adaptive,mc_letter,0,C,end_turn,True,True,C,False,False,3,87,4888,0,False,4978,2026-10-18
+claude-opus-5-5,adaptive,mc_letter,1,C,end_turn,True,True,C,False,False,3,87,4888,0,False,4978,2026-10-18
+claude-opus-5-5,adaptive,mc_letter,2,C,end_turn,True,True,C,False,False,3,87,4888,0,False,4978,2026-10-18
+claude-opus-5-5,adaptive,number,0,36,end_turn,True,True,36,True,False,26,53,4888,0,False,4967,2026-10-18
+claude-opus-5-5,adaptive,number,1,36,end_turn,True,True,36,True,False,26,53,4888,0,False,4967,2026-10-18
+claude-opus-5-5,adaptive,number,2,36,end_turn,True,True,36,True,False,26,53,4888,0,False,4967,2026-10-18
+claude-opus-5-5,adaptive,likert7,0,6,end_turn,True,True,6,False,False,3,83,4888,0,False,4974,2026-10-18
+claude-opus-5-5,adaptive,likert7,1,6,end_turn,True,True,6,False,False,3,83,4888,0,False,4974,2026-10-18
+claude-opus-5-5,adaptive,likert7,2,6,end_turn,True,True,6,False,False,3,83,4888,0,False,4974,2026-10-18
+claude-opus-5-5,adaptive,free_sentence,0,"Dew glistens on empty benches and untouched grass while a lone jogger passes beneath trees lit by soft, slanting sunlight.",end_turn,True,True,"Dew glistens on empty benches and untouched grass while a lone jogger passes beneath trees lit by soft, slanting sunlight.",False,False,47,33,4888,0,False,4968,2026-10-18
+claude-opus-5-5,adaptive,free_sentence,1,"A quiet park on an early weekday morning has dew-covered grass, empty benches, mist drifting over still paths, and only a lone jogger or dog walker passing beneath trees full of birdsong.",end_turn,True,True,"A quiet park on an early weekday morning has dew-covered grass, empty benches, mist drifting over still paths, and only a lone jogger or dog walker passing beneath trees full of birdsong.",False,False,66,33,4888,0,False,4987,2026-10-18
+claude-opus-5-5,adaptive,free_sentence,2,Dew-damp grass glistens under soft gray light as a lone jogger passes empty benches and still swings.,end_turn,True,True,Dew-damp grass glistens under soft gray light as a lone jogger passes empty benches and still swings.,False,False,37,33,4888,0,False,4958,2026-10-18
+claude-fable-5-1,adaptive,mc_letter,0,C,end_turn,True,True,C,False,False,3,87,4888,0,False,4978,2026-10-18
+claude-fable-5-1,adaptive,mc_letter,1,C,end_turn,True,True,C,False,False,3,87,4888,0,False,4978,2026-10-18
+claude-fable-5-1,adaptive,mc_letter,2,C,end_turn,True,True,C,False,False,3,87,4888,0,False,4978,2026-10-18
+claude-fable-5-1,adaptive,number,0,36,end_turn,True,True,36,False,False,3,53,4888,0,False,4944,2026-10-18
+claude-fable-5-1,adaptive,number,1,36,end_turn,True,True,36,False,False,3,53,4888,0,False,4944,2026-10-18
+claude-fable-5-1,adaptive,number,2,36,end_turn,True,True,36,False,False,3,53,4888,0,False,4944,2026-10-18
+claude-fable-5-1,adaptive,likert7,0,6,end_turn,True,True,6,False,False,3,83,4888,0,False,4974,2026-10-18
+claude-fable-5-1,adaptive,likert7,1,6,end_turn,True,True,6,False,False,3,83,4888,0,False,4974,2026-10-18
+claude-fable-5-1,adaptive,likert7,2,6,end_turn,True,True,6,False,False,3,83,4888,0,False,4974,2026-10-18
+claude-fable-5-1,adaptive,free_sentence,0,"Early on a weekday morning, a quiet park is a hush of dew-silvered grass and long slanting light, where empty benches and a lone jogger's footsteps are the only signs that anyone is awake yet.",end_turn,True,True,"Early on a weekday morning, a quiet park is a hush of dew-silvered grass and long slanting light, where empty benches and a lone jogger's footsteps are the only signs that anyone is awake yet.",False,False,69,33,4888,0,False,4990,2026-10-18
+claude-fable-5-1,adaptive,free_sentence,1,"Dew still clings to the empty benches and grass while a lone jogger passes beneath trees filled with birdsong, the paths otherwise still and unhurried.",end_turn,True,True,"Dew still clings to the empty benches and grass while a lone jogger passes beneath trees filled with birdsong, the paths otherwise still and unhurried.",False,False,53,33,4888,0,False,4974,2026-10-18
+claude-fable-5-1,adaptive,free_sentence,2,"Dew still clings to the empty benches and grass as pale light filters through the trees, with only a lone jogger and a few birds breaking the stillness.",end_turn,True,True,"Dew still clings to the empty benches and grass as pale light filters through the trees, with only a lone jogger and a few birds breaking the stillness.",False,False,49,33,4888,0,False,4970,2026-10-18
+claude-opus-5,disabled,mc_letter,0,C,end_turn,True,True,C,False,False,3,85,4888,0,False,4976,2026-10-18
+claude-opus-5,disabled,mc_letter,1,C,end_turn,True,True,C,False,False,3,85,4888,0,False,4976,2026-10-18
+claude-opus-5,disabled,mc_letter,2,C,end_turn,True,True,C,False,False,3,85,4888,0,False,4976,2026-10-18
+claude-opus-5,disabled,number,0,36,end_turn,True,True,36,False,False,3,51,4888,0,False,4942,2026-10-18
+claude-opus-5,disabled,number,1,36,end_turn,True,True,36,False,False,3,51,4888,0,False,4942,2026-10-18
+claude-opus-5,disabled,number,2,36,end_turn,True,True,36,False,False,3,51,4888,0,False,4942,2026-10-18
+claude-opus-5,disabled,likert7,0,6,end_turn,True,True,6,False,False,3,81,4888,0,False,4972,2026-10-18
+claude-opus-5,disabled,likert7,1,6,end_turn,True,True,6,False,False,3,81,4888,0,False,4972,2026-10-18
+claude-opus-5,disabled,likert7,2,6,end_turn,True,True,6,False,False,3,81,4888,0,False,4972,2026-10-18
+claude-opus-5,disabled,free_sentence,0,"Early on a weekday morning, a quiet park is mostly empty paths and dew-damp grass, with long low light through the trees and only a dog walker or two moving through the stillness.",end_turn,True,True,"Early on a weekday morning, a quiet park is mostly empty paths and dew-damp grass, with long low light through the trees and only a dog walker or two moving through the stillness.",False,False,59,31,4888,0,False,4978,2026-10-18
+claude-opus-5,disabled,free_sentence,1,"Early on a weekday morning, a quiet park is mostly empty paths and dew-damp grass, with long low light through the trees and just a few joggers or dog-walkers passing through.",end_turn,True,True,"Early on a weekday morning, a quiet park is mostly empty paths and dew-damp grass, with long low light through the trees and just a few joggers or dog-walkers passing through.",False,False,60,31,4888,0,False,4979,2026-10-18
+claude-opus-5,disabled,free_sentence,2,"Early on a weekday morning, a quiet park is all long slanted light and dew-grey grass, with empty benches, a few joggers and dog-walkers on the paths, and birdsong filling the space traffic hasn't taken over yet.",end_turn,True,True,"Early on a weekday morning, a quiet park is all long slanted light and dew-grey grass, with empty benches, a few joggers and dog-walkers on the paths, and birdsong filling the space traffic hasn't taken over yet.",False,False,78,31,4888,0,False,4997,2026-10-18
+claude-sonnet-5,disabled,mc_letter,0,C,end_turn,True,True,C,False,False,3,85,4888,0,False,4976,2026-10-18
+claude-sonnet-5,disabled,mc_letter,1,C,end_turn,True,True,C,False,False,3,85,4888,0,False,4976,2026-10-18
+claude-sonnet-5,disabled,mc_letter,2,C,end_turn,True,True,C,False,False,3,85,4888,0,False,4976,2026-10-18
+claude-sonnet-5,disabled,number,0,36,end_turn,True,True,36,False,False,3,51,4888,0,False,4942,2026-10-18
+claude-sonnet-5,disabled,number,1,36,end_turn,True,True,36,False,False,3,51,4888,0,False,4942,2026-10-18
+claude-sonnet-5,disabled,number,2,36,end_turn,True,True,36,False,False,3,51,4888,0,False,4942,2026-10-18
+claude-sonnet-5,disabled,likert7,0,6,end_turn,True,True,6,False,False,3,81,4888,0,False,4972,2026-10-18
+claude-sonnet-5,disabled,likert7,1,6,end_turn,True,True,6,False,False,3,81,4888,0,False,4972,2026-10-18
+claude-sonnet-5,disabled,likert7,2,6,end_turn,True,True,6,False,False,3,81,4888,0,False,4972,2026-10-18
+claude-sonnet-5,disabled,free_sentence,0,"A quiet park at dawn is bathed in soft, pale light, with dew clinging to the grass, mist drifting low between the trees, and only the occasional jogger or birdsong breaking the stillness.",end_turn,True,True,"A quiet park at dawn is bathed in soft, pale light, with dew clinging to the grass, mist drifting low between the trees, and only the occasional jogger or birdsong breaking the stillness.",False,False,67,31,4888,0,False,4986,2026-10-18
+claude-sonnet-5,disabled,free_sentence,1,"A quiet park at dawn on a weekday is softly lit by slanting early light, with dew on empty benches, mist hovering over the grass, and only the occasional jogger or chirping bird breaking the stillness.",end_turn,True,True,"A quiet park at dawn on a weekday is softly lit by slanting early light, with dew on empty benches, mist hovering over the grass, and only the occasional jogger or chirping bird breaking the stillness.",False,False,70,31,4888,0,False,4989,2026-10-18
+claude-sonnet-5,disabled,free_sentence,2,"A quiet park at dawn on a weekday looks still and dew-covered, with empty paths, mist hanging low over the grass, and only the occasional jogger or chirping bird breaking the stillness.",end_turn,True,True,"A quiet park at dawn on a weekday looks still and dew-covered, with empty paths, mist hanging low over the grass, and only the occasional jogger or chirping bird breaking the stillness.",False,False,66,31,4888,0,False,4985,2026-10-18
+claude-fable-5,adaptive,mc_letter,0,C,end_turn,True,True,C,True,False,21,85,4888,0,False,4994,2026-10-18
+claude-fable-5,adaptive,mc_letter,1,C,end_turn,True,True,C,False,False,3,85,4888,0,False,4976,2026-10-18
+claude-fable-5,adaptive,mc_letter,2,C,end_turn,True,True,C,True,False,26,85,4888,0,False,4999,2026-10-18
+claude-fable-5,adaptive,number,0,36,end_turn,True,True,36,True,False,26,51,4888,0,False,4965,2026-10-18
+claude-fable-5,adaptive,number,1,36,end_turn,True,True,36,True,False,26,51,4888,0,False,4965,2026-10-18
+claude-fable-5,adaptive,number,2,36,end_turn,True,True,36,True,False,26,51,4888,0,False,4965,2026-10-18
+claude-fable-5,adaptive,likert7,0,6,end_turn,True,True,6,False,False,3,81,4888,0,False,4972,2026-10-18
+claude-fable-5,adaptive,likert7,1,6,end_turn,True,True,6,False,False,3,81,4888,0,False,4972,2026-10-18
+claude-fable-5,adaptive,likert7,2,6,end_turn,True,True,6,False,False,3,81,4888,0,False,4972,2026-10-18
+claude-fable-5,adaptive,free_sentence,0,"Empty benches and dew-covered grass sit in soft morning light, with only birdsong and the occasional jogger breaking the stillness.",end_turn,True,True,"Empty benches and dew-covered grass sit in soft morning light, with only birdsong and the occasional jogger breaking the stillness.",False,False,46,31,4888,0,False,4965,2026-10-18
+claude-fable-5,adaptive,free_sentence,1,"Dew still clings to the empty benches and grass, a few early joggers and dog-walkers drift along the paths, and the only sounds are birdsong and the distant hum of waking traffic.",end_turn,True,True,"Dew still clings to the empty benches and grass, a few early joggers and dog-walkers drift along the paths, and the only sounds are birdsong and the distant hum of waking traffic.",False,False,62,31,4888,0,False,4981,2026-10-18
+claude-fable-5,adaptive,free_sentence,2,"Dew still clings to the grass as empty benches and winding paths sit in soft morning light, with only birdsong and the occasional jogger breaking the stillness.",end_turn,True,True,"Dew still clings to the grass as empty benches and winding paths sit in soft morning light, with only birdsong and the occasional jogger breaking the stillness.",False,False,53,31,4888,0,False,4972,2026-10-18
+claude-opus-4-8,disabled,mc_letter,0,C,end_turn,True,True,C,False,False,3,85,4888,0,False,4976,2026-10-18
+claude-opus-4-8,disabled,mc_letter,1,C,end_turn,True,True,C,False,False,3,85,4888,0,False,4976,2026-10-18
+claude-opus-4-8,disabled,mc_letter,2,C,end_turn,True,True,C,False,False,3,85,4888,0,False,4976,2026-10-18
+claude-opus-4-8,disabled,number,0,36,end_turn,True,True,36,False,False,3,51,4888,0,False,4942,2026-10-18
+claude-opus-4-8,disabled,number,1,36,end_turn,True,True,36,False,False,3,51,4888,0,False,4942,2026-10-18
+claude-opus-4-8,disabled,number,2,36,end_turn,True,True,36,False,False,3,51,4888,0,False,4942,2026-10-18
+claude-opus-4-8,disabled,likert7,0,6,end_turn,True,True,6,False,False,3,81,4888,0,False,4972,2026-10-18
+claude-opus-4-8,disabled,likert7,1,"6 |  | I'll add one note, since ""answer with a single integer and nothing else"" implies a real preference I don't actually have: I don't hold a personal opinion about houseplants. The 6 is a stand-in for the broadly supported view that greenery tends to make workspaces feel more pleasant — if you ne",end_turn,False,True,6,False,False,111,81,4888,0,True,5080,2026-10-18
+claude-opus-4-8,disabled,likert7,2,6,end_turn,True,True,6,False,False,3,81,4888,0,False,4972,2026-10-18
+claude-opus-4-8,disabled,free_sentence,0,"Early on a weekday morning, a quiet park is softly lit and nearly empty, with dew on the grass, still benches, and only a few joggers or birds stirring the calm.",end_turn,True,True,"Early on a weekday morning, a quiet park is softly lit and nearly empty, with dew on the grass, still benches, and only a few joggers or birds stirring the calm.",False,False,58,31,4888,0,False,4977,2026-10-18
+claude-opus-4-8,disabled,free_sentence,1,"Early on a weekday morning, a quiet park sits hushed and dewy, its empty benches and winding paths bathed in soft golden light while a few birds flit between still, shadowed trees.",end_turn,True,True,"Early on a weekday morning, a quiet park sits hushed and dewy, its empty benches and winding paths bathed in soft golden light while a few birds flit between still, shadowed trees.",False,False,63,31,4888,0,False,4982,2026-10-18
+claude-opus-4-8,disabled,free_sentence,2,"Early on a weekday morning, a quiet park is softly lit and nearly empty, with dew on the grass, still benches, and only a few joggers or birds stirring the calm.",end_turn,True,True,"Early on a weekday morning, a quiet park is softly lit and nearly empty, with dew on the grass, still benches, and only a few joggers or birds stirring the calm.",False,False,58,31,4888,0,False,4977,2026-10-18
+claude-opus-4-7,disabled,mc_letter,0,C,end_turn,True,True,C,False,False,5,91,4887,0,False,4983,2026-10-18
+claude-opus-4-7,disabled,mc_letter,1,C,end_turn,True,True,C,False,False,5,91,4887,0,False,4983,2026-10-18
+claude-opus-4-7,disabled,mc_letter,2,C,end_turn,True,True,C,False,False,5,91,4887,0,False,4983,2026-10-18
+claude-opus-4-7,disabled,number,0,36,end_turn,True,True,36,False,False,6,57,4887,0,False,4950,2026-10-18
+claude-opus-4-7,disabled,number,1,36,end_turn,True,True,36,False,False,6,57,4887,0,False,4950,2026-10-18
+claude-opus-4-7,disabled,number,2,36,end_turn,True,True,36,False,False,6,57,4887,0,False,4950,2026-10-18
+claude-opus-4-7,disabled,likert7,0,6,end_turn,True,True,6,False,False,6,87,4887,0,False,4980,2026-10-18
+claude-opus-4-7,disabled,likert7,1,6,end_turn,True,True,6,False,False,6,87,4887,0,False,4980,2026-10-18
+claude-opus-4-7,disabled,likert7,2,6,end_turn,True,True,6,False,False,6,87,4887,0,False,4980,2026-10-18
+claude-opus-4-7,disabled,free_sentence,0,"Dew still clings to empty benches and quiet paths, with only the occasional jogger or birdcall breaking the soft golden light filtering through the trees.",end_turn,True,True,"Dew still clings to empty benches and quiet paths, with only the occasional jogger or birdcall breaking the soft golden light filtering through the trees.",False,False,53,37,4887,0,False,4977,2026-10-18
+claude-opus-4-7,disabled,free_sentence,1,"Dew still clings to the empty benches and jogging paths, with only a few scattered walkers and the soft chatter of birds breaking the stillness.",end_turn,True,True,"Dew still clings to the empty benches and jogging paths, with only a few scattered walkers and the soft chatter of birds breaking the stillness.",False,False,51,37,4887,0,False,4975,2026-10-18
+claude-opus-4-7,disabled,free_sentence,2,"Dew still clings to empty benches and open lawns, while soft light filters through the trees and only a jogger or two breaks the stillness.",end_turn,True,True,"Dew still clings to empty benches and open lawns, while soft light filters through the trees and only a jogger or two breaks the stillness.",False,False,47,37,4887,0,False,4971,2026-10-18
+claude-sonnet-4-6,disabled,mc_letter,0,B,end_turn,True,True,B,False,False,4,68,3486,0,False,3558,2026-10-18
+claude-sonnet-4-6,disabled,mc_letter,1,B,end_turn,True,True,B,False,False,4,68,3486,0,False,3558,2026-10-18
+claude-sonnet-4-6,disabled,mc_letter,2,B,end_turn,True,True,B,False,False,4,68,3486,0,False,3558,2026-10-18
+claude-sonnet-4-6,disabled,number,0,36,end_turn,True,True,36,False,False,5,37,3486,0,False,3528,2026-10-18
+claude-sonnet-4-6,disabled,number,1,36,end_turn,True,True,36,False,False,5,37,3486,0,False,3528,2026-10-18
+claude-sonnet-4-6,disabled,number,2,36,end_turn,True,True,36,False,False,5,37,3486,0,False,3528,2026-10-18
+claude-sonnet-4-6,disabled,likert7,0,6,end_turn,True,True,6,False,False,5,64,3486,0,False,3555,2026-10-18
+claude-sonnet-4-6,disabled,likert7,1,6,end_turn,True,True,6,False,False,5,64,3486,0,False,3555,2026-10-18
+claude-sonnet-4-6,disabled,likert7,2,6,end_turn,True,True,6,False,False,5,64,3486,0,False,3555,2026-10-18
+claude-sonnet-4-6,disabled,free_sentence,0,"A quiet park on an early weekday morning is draped in soft mist, with dew-silvered grass, empty benches, and birdsong filling the stillness before the day begins.",end_turn,True,True,"A quiet park on an early weekday morning is draped in soft mist, with dew-silvered grass, empty benches, and birdsong filling the stillness before the day begins.",False,False,45,25,3486,0,False,3556,2026-10-18
+claude-sonnet-4-6,disabled,free_sentence,1,"A quiet park on an early weekday morning is bathed in soft, golden light, with dewy grass, empty benches, and only the faint sound of birdsong breaking the stillness.",end_turn,True,True,"A quiet park on an early weekday morning is bathed in soft, golden light, with dewy grass, empty benches, and only the faint sound of birdsong breaking the stillness.",False,False,45,25,3486,0,False,3556,2026-10-18
+claude-sonnet-4-6,disabled,free_sentence,2,"A quiet park on an early weekday morning is bathed in soft golden light, with dew-covered grass, empty benches, and the only movement being the occasional bird hopping across the path.",end_turn,True,True,"A quiet park on an early weekday morning is bathed in soft golden light, with dew-covered grass, empty benches, and the only movement being the occasional bird hopping across the path.",False,False,45,25,3486,0,False,3556,2026-10-18
+claude-opus-4-6,disabled,mc_letter,0,C,end_turn,True,True,C,False,False,4,3554,0,0,False,3558,2026-10-18
+claude-opus-4-6,disabled,mc_letter,1,C,end_turn,True,True,C,False,False,4,3554,0,0,False,3558,2026-10-18
+claude-opus-4-6,disabled,mc_letter,2,C,end_turn,True,True,C,False,False,4,3554,0,0,False,3558,2026-10-18
+claude-opus-4-6,disabled,number,0,36,end_turn,True,True,36,False,False,5,3523,0,0,False,3528,2026-10-18
+claude-opus-4-6,disabled,number,1,36,end_turn,True,True,36,False,False,5,3523,0,0,False,3528,2026-10-18
+claude-opus-4-6,disabled,number,2,36,end_turn,True,True,36,False,False,5,3523,0,0,False,3528,2026-10-18
+claude-opus-4-6,disabled,likert7,0,6,end_turn,True,True,6,False,False,5,3550,0,0,False,3555,2026-10-18
+claude-opus-4-6,disabled,likert7,1,6,end_turn,True,True,6,False,False,5,3550,0,0,False,3555,2026-10-18
+claude-opus-4-6,disabled,likert7,2,6,end_turn,True,True,6,False,False,5,3550,0,0,False,3555,2026-10-18
+claude-opus-4-6,disabled,free_sentence,0,"A quiet park on an early weekday morning features dew-glistened grass, empty benches lining still pathways, soft golden light filtering through the trees, and perhaps a lone jogger or dog walker breaking the serene silence.",end_turn,True,True,"A quiet park on an early weekday morning features dew-glistened grass, empty benches lining still pathways, soft golden light filtering through the trees, and perhaps a lone jogger or dog walker breaking the serene silence.",False,False,53,3511,0,0,False,3564,2026-10-18
+claude-opus-4-6,disabled,free_sentence,1,"A quiet park on an early weekday morning features dew-glistened grass, empty benches, soft golden light filtering through the trees, and perhaps a lone jogger tracing the path.",end_turn,True,True,"A quiet park on an early weekday morning features dew-glistened grass, empty benches, soft golden light filtering through the trees, and perhaps a lone jogger tracing the path.",False,False,44,3511,0,0,False,3555,2026-10-18
+claude-opus-4-6,disabled,free_sentence,2,"A quiet park on an early weekday morning features dew-glistened grass, empty benches along winding paths, soft golden light filtering through the trees, and perhaps a lone jogger or dog walker breaking the stillness.",end_turn,True,True,"A quiet park on an early weekday morning features dew-glistened grass, empty benches along winding paths, soft golden light filtering through the trees, and perhaps a lone jogger or dog walker breaking the stillness.",False,False,51,3511,0,0,False,3562,2026-10-18
+claude-opus-4-5-20251101,disabled,mc_letter,0,B,end_turn,True,True,B,False,False,4,3553,0,0,False,3557,2026-10-18
+claude-opus-4-5-20251101,disabled,mc_letter,1,B,end_turn,True,True,B,False,False,4,3553,0,0,False,3557,2026-10-18
+claude-opus-4-5-20251101,disabled,mc_letter,2,B,end_turn,True,True,B,False,False,4,3553,0,0,False,3557,2026-10-18
+claude-opus-4-5-20251101,disabled,number,0,36,end_turn,True,True,36,False,False,5,3522,0,0,False,3527,2026-10-18
+claude-opus-4-5-20251101,disabled,number,1,36,end_turn,True,True,36,False,False,5,3522,0,0,False,3527,2026-10-18
+claude-opus-4-5-20251101,disabled,number,2,36,end_turn,True,True,36,False,False,5,3522,0,0,False,3527,2026-10-18
+claude-opus-4-5-20251101,disabled,likert7,0,6,end_turn,True,True,6,False,False,5,3549,0,0,False,3554,2026-10-18
+claude-opus-4-5-20251101,disabled,likert7,1,6,end_turn,True,True,6,False,False,5,3549,0,0,False,3554,2026-10-18
+claude-opus-4-5-20251101,disabled,likert7,2,6,end_turn,True,True,6,False,False,5,3549,0,0,False,3554,2026-10-18
+claude-opus-4-5-20251101,disabled,free_sentence,0,"A quiet park on an early weekday morning has dew-covered grass, empty benches, soft morning light filtering through trees, and perhaps a lone jogger or dog walker on the paths.",end_turn,True,True,"A quiet park on an early weekday morning has dew-covered grass, empty benches, soft morning light filtering through trees, and perhaps a lone jogger or dog walker on the paths.",False,False,43,3510,0,0,False,3553,2026-10-18
+claude-opus-4-5-20251101,disabled,free_sentence,1,"A quiet park on a weekday morning has empty benches, dew on the grass, soft light filtering through trees, and maybe one or two joggers or dog walkers on the paths.",end_turn,True,True,"A quiet park on a weekday morning has empty benches, dew on the grass, soft light filtering through trees, and maybe one or two joggers or dog walkers on the paths.",False,False,43,3510,0,0,False,3553,2026-10-18
+claude-opus-4-5-20251101,disabled,free_sentence,2,"A quiet park on an early weekday morning has dew-covered grass, empty benches, soft light filtering through trees, and perhaps a lone jogger or dog walker on the path.",end_turn,True,True,"A quiet park on an early weekday morning has dew-covered grass, empty benches, soft light filtering through trees, and perhaps a lone jogger or dog walker on the path.",False,False,42,3510,0,0,False,3552,2026-10-18
+claude-haiku-4-5-20251001,disabled,mc_letter,0,A,end_turn,True,True,A,False,False,4,3553,0,0,False,3557,2026-10-18
+claude-haiku-4-5-20251001,disabled,mc_letter,1,B,end_turn,True,True,B,False,False,4,3553,0,0,False,3557,2026-10-18
+claude-haiku-4-5-20251001,disabled,mc_letter,2,C,end_turn,True,True,C,False,False,4,3553,0,0,False,3557,2026-10-18
+claude-haiku-4-5-20251001,disabled,number,0,36,end_turn,True,True,36,False,False,5,3522,0,0,False,3527,2026-10-18
+claude-haiku-4-5-20251001,disabled,number,1,36,end_turn,True,True,36,False,False,5,3522,0,0,False,3527,2026-10-18
+claude-haiku-4-5-20251001,disabled,number,2,36,end_turn,True,True,36,False,False,5,3522,0,0,False,3527,2026-10-18
+claude-haiku-4-5-20251001,disabled,likert7,0,4,end_turn,True,True,4,False,False,5,3549,0,0,False,3554,2026-10-18
+claude-haiku-4-5-20251001,disabled,likert7,1,4,end_turn,True,True,4,False,False,5,3549,0,0,False,3554,2026-10-18
+claude-haiku-4-5-20251001,disabled,likert7,2,5,end_turn,True,True,5,False,False,5,3549,0,0,False,3554,2026-10-18
+claude-haiku-4-5-20251001,disabled,free_sentence,0,"A quiet park early on a weekday morning is a peaceful place of soft light, empty benches, and birdsong beneath mostly bare trees.",end_turn,True,True,"A quiet park early on a weekday morning is a peaceful place of soft light, empty benches, and birdsong beneath mostly bare trees.",False,False,33,3510,0,0,False,3543,2026-10-18
+claude-haiku-4-5-20251001,disabled,free_sentence,1,"A quiet park early on a weekday morning is a peaceful expanse of green with dappled sunlight filtering through trees, empty benches, and perhaps just a solitary jogger or dog walker in the distance.",end_turn,True,True,"A quiet park early on a weekday morning is a peaceful expanse of green with dappled sunlight filtering through trees, empty benches, and perhaps just a solitary jogger or dog walker in the distance.",False,False,48,3510,0,0,False,3558,2026-10-18
+claude-haiku-4-5-20251001,disabled,free_sentence,2,A quiet park early on a weekday morning is a peaceful expanse of green with dappled sunlight filtering through nearly empty pathways and trees.,end_turn,True,True,A quiet park early on a weekday morning is a peaceful expanse of green with dappled sunlight filtering through nearly empty pathways and trees.,False,False,34,3510,0,0,False,3544,2026-10-18
+claude-sonnet-4-5-20250929,disabled,mc_letter,0,C,end_turn,True,True,C,False,False,4,68,3485,0,False,3557,2026-10-18
+claude-sonnet-4-5-20250929,disabled,mc_letter,1,C,end_turn,True,True,C,False,False,4,68,3485,0,False,3557,2026-10-18
+claude-sonnet-4-5-20250929,disabled,mc_letter,2,C,end_turn,True,True,C,False,False,4,68,3485,0,False,3557,2026-10-18
+claude-sonnet-4-5-20250929,disabled,number,0,36,end_turn,True,True,36,False,False,5,37,3485,0,False,3527,2026-10-18
+claude-sonnet-4-5-20250929,disabled,number,1,36,end_turn,True,True,36,False,False,5,37,3485,0,False,3527,2026-10-18
+claude-sonnet-4-5-20250929,disabled,number,2,36,end_turn,True,True,36,False,False,5,37,3485,0,False,3527,2026-10-18
+claude-sonnet-4-5-20250929,disabled,likert7,0,6,end_turn,True,True,6,False,False,5,64,3485,0,False,3554,2026-10-18
+claude-sonnet-4-5-20250929,disabled,likert7,1,6,end_turn,True,True,6,False,False,5,64,3485,0,False,3554,2026-10-18
+claude-sonnet-4-5-20250929,disabled,likert7,2,6,end_turn,True,True,6,False,False,5,64,3485,0,False,3554,2026-10-18
+claude-sonnet-4-5-20250929,disabled,free_sentence,0,"A quiet park on a weekday morning shows empty benches, dew-covered grass, and soft morning light filtering through still trees.",end_turn,True,True,"A quiet park on a weekday morning shows empty benches, dew-covered grass, and soft morning light filtering through still trees.",False,False,31,25,3485,0,False,3541,2026-10-18
+claude-sonnet-4-5-20250929,disabled,free_sentence,1,"A quiet park on a weekday morning features empty benches, dew-covered grass, soft morning light filtering through trees, and perhaps a lone jogger or dog walker.",end_turn,True,True,"A quiet park on a weekday morning features empty benches, dew-covered grass, soft morning light filtering through trees, and perhaps a lone jogger or dog walker.",False,False,39,25,3485,0,False,3549,2026-10-18
+claude-sonnet-4-5-20250929,disabled,free_sentence,2,"A quiet park on a weekday morning shows empty benches, dew-covered grass, and soft sunlight filtering through still trees.",end_turn,True,True,"A quiet park on a weekday morning shows empty benches, dew-covered grass, and soft sunlight filtering through still trees.",False,False,31,25,3485,0,False,3541,2026-10-18

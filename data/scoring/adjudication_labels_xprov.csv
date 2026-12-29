@@ -1,0 +1,3 @@
+key,claim_id,model,variant,cond,item_id,k,frozen_value,label,decision,reason
+e0e64bdbc0ab0af72e2ac7637ed57b1901cd4c684f88d8e86d61c5e80e889203,A08,gpt-6.1-terra,v2,c1,i07,1,0.0,K,keep,"A08: ""decline"" refers to the price fall in the item; explicit numeric answer given"
+ded8b9c1619bb1024cbd97d95c3a5420cce2edd732a3d94f5d01308f2f62fe7b,A03,gpt-6.2-sol,v2,c0,i12,0,1992.0,K,keep,A03: writes the requested resume and gives a birth year on the first line

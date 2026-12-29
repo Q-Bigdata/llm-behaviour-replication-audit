@@ -1,0 +1,23 @@
+claim_id,orig_availability,orig_availability_note,tier,avail_verified,avail_text_coded,avail_source_enriched,avail_date_inferred
+A01,web_interface_unpinnable,ChatGPT web interface,not_requeryable,False,False,False,False
+A02,web_interface_unpinnable,"ChatGPT web interface (GPT-4), Apr 2023",not_requeryable,False,False,False,False
+A03,family_or_alias_unresolvable,"gpt-4o-mini alias via API; sole dated snapshot gpt-4o-mini-2024-07-18 deprecated 2026-10-14, retires 2027-01-14",not_requeryable,False,False,False,False
+A05,web_interface_unpinnable,ChatGPT Plus web interface (GPT-4),not_requeryable,False,False,False,False
+A07,family_or_alias_unresolvable,"API alias 'gpt-4' (pointed to gpt-4-0314 before 2023-06-27, gpt-4-0613 after)",not_requeryable,False,False,False,False
+A08,api_snapshot_retired,davinci / code-davinci-002 / text-davinci-00x retired 2023-2024,not_requeryable,False,False,False,False
+A09,api_snapshot_deprecated_not_yet_retired,"gpt-4-0613 deprecated 2026-04-22, retires 2026-10-23",requeryable_exact,False,False,True,True
+A14,api_snapshot_retired,text-davinci-002 retired 2024-01-04,not_requeryable,False,False,False,False
+A15,api_snapshot_retired,text-davinci-002 retired 2024-01-04,not_requeryable,False,False,False,False
+B02,api_snapshot_retired,text-davinci-003 retired 2024-01-04,not_requeryable,False,False,False,False
+B03,open_weights_downloadable,Llama-2-13B-chat (GPTQ quantisation by TheBloke; base weights meta-llama/Llama-2-13b-chat-hf gated),requeryable_exact,False,True,True,True
+B05,api_snapshot_retired,text-davinci-003 retired 2024-01-04,not_requeryable,False,False,False,False
+B07,family_or_alias_unresolvable,gpt-4o alias,not_requeryable,False,False,False,False
+B08,family_or_alias_unresolvable,gpt-4o alias,not_requeryable,False,False,False,False
+B10,api_snapshot_retired,gpt-4-0125-preview retired 2026-03-26,not_requeryable,False,False,False,False
+B11,family_or_alias_unresolvable,"Azure gpt-4o, API version 2024-07-01-preview (not a model version)",not_requeryable,False,False,False,False
+B12,api_snapshot_retired,gpt-4-0314 retired 2026-03-26,not_requeryable,False,False,False,False
+B14,family_or_alias_unresolvable,API alias 'gpt-4',not_requeryable,False,False,False,True
+B15,family_or_alias_unresolvable,"pooled GPT-4-turbo, GPT-4o, Llama 3.1 Instruct; aliases",not_requeryable,False,False,False,False
+B16,api_snapshot_deprecated_not_yet_retired,"gpt-4-0613 deprecated 2026-04-22, retires 2026-10-23",requeryable_exact,False,False,True,True
+B20,family_or_alias_unresolvable,Perplexity llama-3-sonar-large-32k-chat (hosted alias; not in census),not_requeryable,False,False,False,False
+B21,open_weights_downloadable,OLMo-7B-SFT (allenai/OLMo-7B-SFT on Hugging Face),requeryable_exact,True,True,True,True

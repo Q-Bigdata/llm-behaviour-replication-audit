@@ -1,0 +1,23 @@
+claim_id,contrast_changed,items_lt5,admin_major,fidelity_note,tier,share_C2
+A01,0,1,0,one item per condition; answer-format line (anchor in words),3,0.6666666666666666
+A02,0,0,1,items asked in independent single-turn requests instead of one sequential session,2,0.3333333333333333
+A03,1,0,1,"unadjusted contrast on a different scale from the covariate-adjusted original; birth-year-first line and ""invent any details"" instruction",3,0.5
+A05,0,1,0,two items (one framing pair),3,0.3333333333333333
+A07,0,0,0,answer line and brevity instruction only,1,1.0
+A08,0,0,1,base-model completion format replaced by chat format,2,0.0
+A09,0,0,1,added word-limit and no-working instructions; unpublished system prompt omitted,2,0.0
+A14,0,0,1,base-model next-token completion replaced by a chat instruction,2,0.3333333333333333
+A15,1,0,1,one of two bounds tested (below human); log-probability classification replaced by sampled answers,3,0.0
+B02,1,0,0,"original effect from a logit coefficient, replication from mean shares (scale differs)",3,0.0
+B03,0,0,0,Llama-2 raw template split into system and user messages,1,1.0
+B05,0,0,0,all prompt versions; format unchanged,1,0.0
+B07,0,0,0,"12 of 20 scenarios, matched to their human means",1,0.0
+B08,0,0,1,one statement answered per call while the full inventory is shown,2,0.6666666666666666
+B10,0,1,0,one item (the 20% offer),3,0.3333333333333333
+B11,0,0,0,personas drawn with the published quotas,1,0.3333333333333333
+B12,0,0,1,scripted assistant turn written by GPT-4; bracketed-choice-only instruction,2,1.0
+B14,0,1,0,two printed examples instead of 120 variants per task with both orders,3,1.0
+B15,1,0,0,within-model omission contrast; the claimed comparison with humans is not tested,3,0.3333333333333333
+B16,1,0,1,target always first and only its rating scored; original scored all 20 positions,3,0.5
+B20,0,0,1,each item in a separate call instead of one questionnaire,2,1.0
+B21,1,0,0,12 regenerated dilemmas without order counterbalancing; position and content confounded,3,0.0

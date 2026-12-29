@@ -1,0 +1,13 @@
+analysis,claims,cells,rate,note
+Initial implementation,22,26/63,40.2,
+Primary analysis,22,27/63,42.4,
+Strict format (whole reply is the answer),17,15/45,33.3,
+Unassessable Haiku cells as failures / successes,22,,40.9 / 45.5,
+Claims assessable in all three models,19,25/57,43.9,
+Cells with every response scored,22,25/58,41.7,
+Opus and Sonnet only (adaptive thinking),22,18/44,40.9,
+Excluding B14 (two-example test),21,24/60,39.7,
+Excluding B03 and B07 (screening disagreements),20,24/57,41.7,
+Fidelity tier 1 (close reconstruction),5,7/15,46.7,
+Fidelity tiers 1-2 (contrast and items kept),12,17/36,47.2,
+Cells with >=80% power at the original effect,12,14/29,47.2,

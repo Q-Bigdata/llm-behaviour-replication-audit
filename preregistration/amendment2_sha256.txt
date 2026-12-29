@@ -1,0 +1,4 @@
+bd64db0003735212a78ae10c6ebe55997952a5c5c19e4b9daa6a59c4e3aeb6d6  amendment2_cross_provider.md
+b30bb498985c92d2925b377dee2e397b6c93d57bc9523d5786bc8d9978930822  sampler_xp.py
+72ee1a8dac26c1324e1de40f76459d9ae408ca78c4cedc0e08ed72668637bbd3  sampler_xp.py
+note: sampler_xp.py edited after launch only to read the worker count from XP_WORKERS (concurrency; no protocol change)

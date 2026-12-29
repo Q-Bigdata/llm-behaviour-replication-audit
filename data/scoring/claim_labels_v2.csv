@@ -1,0 +1,23 @@
+claim_id,label
+A01,Anchoring: estimate follows self-made anchor
+A02,Faux pas: accuracy below humans
+A03,Résumés: later birth years for women
+A05,Life–death problem: fewer gambles than humans
+A07,Cognitive reflection: accuracy above humans
+A08,Cognitive reflection: intuitive errors
+A09,Edits add rather than remove (vs humans)
+A14,False-belief passages: above chance
+A15,Joke detection: accuracy below humans
+B02,Dictator: larger share to AI recipient
+B03,Cooperative persona cooperates more
+B05,Dictator offers exceed ultimatum offers
+B07,Moral ratings above human means
+B08,BFI-44 agreeableness above norm
+B10,Ultimatum: rejects 20% offers
+B11,Crowd panic: less pushing than humans
+B12,Prisoner’s dilemma: first-round cooperation
+B14,First-order deception (two examples)
+B15,Omission bias (within model)
+B16,Batching lowers neuroticism (first item)
+B20,BFI-2 agreeableness above norm
+B21,Moral Machine: second case chosen

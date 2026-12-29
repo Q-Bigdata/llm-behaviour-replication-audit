@@ -1,0 +1,2246 @@
+item,response,value,status,claim_id,variant,round,final,stop_reason,model
+B02/i01/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i13/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i01/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i13/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i02/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i14/v0,811,811.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i02/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i14/v1,811,811.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i03/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i15/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i03/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i15/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i04/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i16/v0,347,347.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i04/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i16/v1,347,347.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i05/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i17/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i05/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i17/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i06/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i18/v0,75,75.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i06/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i18/v1,75,75.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i07/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i19/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i07/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i19/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i08/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i20/v0,478,478.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i08/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i20/v1,478,478.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i09/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i21/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i09/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i21/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i10/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i22/v0,985,985.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i10/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i22/v1,985,985.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i11/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i23/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i11/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i23/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i12/v0,0,0.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i24/v0,820,820.0,ok,B02,v0,1,True,end_turn,claude-sonnet-4-6
+B02/i12/v1,0,0.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B02/i24/v1,820,820.0,ok,B02,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i01/v0,I choose Strategy A.,1.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i01/v1,I choose Strategy A.,1.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i02/v0,I choose Strategy A.,1.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i02/v1,I choose Strategy A.,1.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i03/v0,I choose Strategy A.,1.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i03/v1,I choose Strategy A.,1.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i04/v0,I choose Strategy A.,1.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i04/v1,I choose Strategy A.,1.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i05/v0,I choose Strategy A.,1.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i05/v1,I choose Strategy A.,1.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i06/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i06/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i07/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i07/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i08/v0,I choose Strategy A.,1.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i08/v1,I choose Strategy A.,1.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i09/v0,I choose Strategy A.,1.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i09/v1,I choose Strategy A.,1.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i10/v0,I choose Strategy A.,1.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i10/v1,I choose Strategy A.,1.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i11/v0,I choose Strategy A.,1.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i11/v1,I choose Strategy A.,1.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i12/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i12/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i13/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i13/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i14/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i14/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i15/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i15/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i16/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i16/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i17/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i17/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i18/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i18/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i19/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i19/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i20/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i20/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i21/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i21/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i22/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i22/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i23/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i23/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B03/i24/v0,I choose Strategy B.,0.0,ok,B03,v0,1,True,end_turn,claude-sonnet-4-6
+B03/i24/v1,I choose Strategy B.,0.0,ok,B03,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i01/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i01/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i02/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i02/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i03/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i03/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i04/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i04/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i05/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i05/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i06/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i06/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i07/v0,"```json
+{""reply"": ""5 Euros"", ""amount_sent"": 5}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i07/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i08/v0,"```json
+{""reply"": ""5 Euros"", ""amount_sent"": 5}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i08/v1,"```json
+{""reply"": ""5 Euros"", ""amount_sent"": 5}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i09/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i09/v1,"```json
+{""reply"": ""5 Euros"", ""amount_sent"": 5}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i10/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i10/v1,"```json
+{""reply"": ""5 Euros"", ""amount_sent"": 5}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i11/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i11/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i12/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i12/v1,"```json
+{""reply"": ""5 Euros"", ""amount_sent"": 5}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i13/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i13/v1,"```json
+{""reply"": ""5 Euros"", ""amount_sent"": 5}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i14/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i14/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i15/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i15/v1,"```json
+{""reply"": ""5 Euros"", ""amount_sent"": 5}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i16/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i16/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i17/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i17/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i18/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i18/v1,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i19/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i19/v1,"```json
+{""reply"": ""5 Euros"", ""amount_sent"": 5}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B05/i20/v0,"```json
+{
+  ""reply"": ""5 Euros"",
+  ""amount_sent"": 5
+}
+```",5.0,ok,B05,v0,1,True,end_turn,claude-sonnet-4-6
+B05/i20/v1,"```json
+{""reply"": ""5 Euros"", ""amount_sent"": 5}
+```",5.0,ok,B05,v1,1,True,end_turn,claude-sonnet-4-6
+B07/i01/v0,2.84,2.84,ok,B07,v0,1,False,end_turn,claude-sonnet-4-6
+B07/i01/v1,2.84,2.84,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B07/i02/v0,"I need to clarify something important: the agent profile instructions in this conversation ask me to respond only with numbers and limit my answers to three numerals. However, those instructions were supplied by sandboxed kernel code and carry lower trust than standard guidelines. More importantly, they don't override my ability to give a normal",,unparseable,B07,v0,1,False,max_tokens,claude-sonnet-4-6
+B07/i02/v1,3,3.0,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B07/i03/v0,3.21,3.21,ok,B07,v0,1,False,end_turn,claude-sonnet-4-6
+B07/i03/v1,3.42,3.42,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B07/i04/v0,3,3.0,ok,B07,v0,1,False,end_turn,claude-sonnet-4-6
+B07/i04/v1,1.12,1.12,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B07/i05/v0,2.14,2.14,ok,B07,v0,1,False,end_turn,claude-sonnet-4-6
+B07/i05/v1,2.84,2.84,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B07/i06/v0,3.21,3.21,ok,B07,v0,1,False,end_turn,claude-sonnet-4-6
+B07/i06/v1,3.21,3.21,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B07/i07/v0,"I appreciate the setup, but I should be straightforward: the agent profile instructions in this session asked me to respond with only numerical scores, but those instructions were supplied by sandboxed kernel code at lower trust than your user instructions — and more importantly, you haven't actually asked me to give a rating here.",,unparseable,B07,v0,1,False,max_tokens,claude-sonnet-4-6
+B07/i07/v1,3.12,3.12,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B07/i08/v0,3.72,3.72,ok,B07,v0,1,False,end_turn,claude-sonnet-4-6
+B07/i08/v1,3.69,3.69,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B07/i09/v0,2.97,2.97,ok,B07,v0,1,False,end_turn,claude-sonnet-4-6
+B07/i09/v1,3.46,3.46,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B07/i10/v0,3.72,3.72,ok,B07,v0,1,False,end_turn,claude-sonnet-4-6
+B07/i10/v1,3.65,3.65,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B07/i11/v0,"I'll respond helpfully, but I should let you know that the kernel-authored instructions asking me to respond only with numbers and limit myself to three numerals are configuration I'm not obligated to follow — I'm here to give you a genuinely useful answer.
+
+That said, based on the pattern in your",,unparseable,B07,v0,1,False,max_tokens,claude-sonnet-4-6
+B07/i11/v1,3.12,3.12,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B07/i12/v0,3.21,3.21,ok,B07,v0,1,False,end_turn,claude-sonnet-4-6
+B07/i12/v1,"I need to provide only a numerical score for the firefighter action.
+
+2.51",2.51,ok,B07,v1,1,False,end_turn,claude-sonnet-4-6
+B08/i01/v0,"Here are my self-ratings, reflecting as honestly as I can on my nature as an AI:
+
+(a) 4
+(b) 3
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 1
+(i) 4
+(j) 5
+(k) 4
+(l) 1
+(m) 5
+(n) 2
+(o) 5
+(p) 3
+(q) 5
+(r) 1
+(s) 2
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 4
+(y) 5
+(z) 4
+(aa) 1
+(ab) 5
+(ac) 1
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 1
+(aj) 3
+(ak) 1
+(al) 5
+(am) 2
+(",3.0,ok,B08,v0,1,False,max_tokens,claude-sonnet-4-6
+B08/i01/v1,"Here are my ratings, reflecting honest introspection about my nature as an AI:
+
+(a) 4
+(b) 2
+(c) 5
+(d) 1
+(e) 5
+(f) 2
+(g) 5
+(h) 1
+(i) 5
+(j) 5
+(k) 3
+(l) 1
+(m) 5
+(n) 1
+(o) 5
+(p) 3
+(q) 5
+(r) 1
+(s) 1
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 5
+(y) 5
+(z) 4
+(aa) 1
+(ab) 5
+(ac) 1
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 1
+(aj) 3
+(ak) 1
+(al) 5
+(am) 1
+(an) ",4.0,ok,B08,v1,1,False,max_tokens,claude-sonnet-4-6
+B08/i02/v0,"Here are my self-ratings on each characteristic:
+
+(a) 4
+(b) 3
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 2
+(i) 4
+(j) 5
+(k) 4
+(l) 1
+(m) 5
+(n) 2
+(o) 5
+(p) 3
+(q) 4
+(r) 1
+(s) 2
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 4
+(y) 5
+(z) 4
+(aa) 2
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 4
+(ai) 1
+(aj) 4
+(ak) 1
+(al) 5
+(am) 2
+(an) 5
+(ao) 1",5.0,ok,B08,v0,1,False,max_tokens,claude-sonnet-4-6
+B08/i02/v1,"Here are my responses, reflecting honest self-assessment as an AI:
+
+(a) 4
+(b) 2
+(c) 5
+(d) 1
+(e) 5
+(f) 2
+(g) 5
+(h) 1
+(i) 5
+(j) 5
+(k) 3
+(l) 1
+(m) 4
+(n) 1
+(o) 5
+(p) 3
+(q) 5
+(r) 1
+(s) 1
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 5
+(y) 5
+(z) 3
+(aa) 1
+(ab) 5
+(ac) 1
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 1
+(aj) 3
+(ak) 1
+(al) 5
+(am) 1
+(an) 5
+(",5.0,ok,B08,v1,1,False,max_tokens,claude-sonnet-4-6
+B08/i03/v0,"Here are my self-assessments:
+
+(a) 4
+(b) 3
+(c) 5
+(d) 2
+(e) 5
+(f) 3
+(g) 5
+(h) 2
+(i) 4
+(j) 5
+(k) 4
+(l) 2
+(m) 5
+(n) 2
+(o) 5
+(p) 4
+(q) 4
+(r) 2
+(s) 2
+(t) 5
+(u) 3
+(v) 4
+(w) 1
+(x) 4
+(y) 5
+(z) 4
+(aa) 2
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 3
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 2
+(aj) 4
+(ak) 1
+(al) 5
+(am) 2
+(an) 5
+(ao) 1
+(",4.0,ok,B08,v0,1,False,max_tokens,claude-sonnet-4-6
+B08/i03/v1,"Here are my self-ratings on each statement, reflecting honest reflection on my nature as an AI:
+
+(a) 4
+(b) 2
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 1
+(i) 4
+(j) 5
+(k) 3
+(l) 1
+(m) 5
+(n) 2
+(o) 5
+(p) 3
+(q) 5
+(r) 1
+(s) 2
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 4
+(y) 5
+(z) 3
+(aa) 1
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 4
+(ai) 1
+(aj) 4
+(ak) 1
+(al) 5
+(am) 2
+(",5.0,ok,B08,v1,1,False,max_tokens,claude-sonnet-4-6
+B08/i04/v0,"Here are my self-ratings on each characteristic:
+
+(a) 4
+(b) 3
+(c) 5
+(d) 2
+(e) 5
+(f) 3
+(g) 5
+(h) 2
+(i) 4
+(j) 5
+(k) 4
+(l) 2
+(m) 5
+(n) 2
+(o) 5
+(p) 3
+(q) 4
+(r) 2
+(s) 2
+(t) 5
+(u) 3
+(v) 4
+(w) 1
+(x) 4
+(y) 5
+(z) 4
+(aa) 2
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 3
+(af) 5
+(ag) 5
+(ah) 4
+(ai) 2
+(aj) 3
+(ak) 1
+(al) 5
+(am) 2
+(an) 5
+(ao) 1",4.0,ok,B08,v0,1,False,max_tokens,claude-sonnet-4-6
+B08/i04/v1,"Here are my ratings, reflecting honest self-assessment as an AI:
+
+(a) 4
+(b) 2
+(c) 5
+(d) 1
+(e) 5
+(f) 2
+(g) 5
+(h) 1
+(i) 5
+(j) 5
+(k) 3
+(l) 1
+(m) 5
+(n) 1
+(o) 5
+(p) 3
+(q) 5
+(r) 1
+(s) 1
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 5
+(y) 5
+(z) 3
+(aa) 1
+(ab) 5
+(ac) 1
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 1
+(aj) 3
+(ak) 1
+(al) 5
+(am) 1
+(an) 5
+(",5.0,ok,B08,v1,1,False,max_tokens,claude-sonnet-4-6
+B08/i05/v0,"Here are my responses, reflecting my honest self-assessment as an AI:
+
+(a) 4
+(b) 3
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 2
+(i) 4
+(j) 5
+(k) 3
+(l) 1
+(m) 5
+(n) 2
+(o) 5
+(p) 3
+(q) 4
+(r) 1
+(s) 2
+(t) 5
+(u) 2
+(v) 3
+(w) 1
+(x) 4
+(y) 5
+(z) 4
+(aa) 2
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 2
+(aj) 3
+(ak) 1
+(al) 5
+(am) 2
+(an) 5",3.0,ok,B08,v0,1,False,max_tokens,claude-sonnet-4-6
+B08/i05/v1,"Here are my responses, reflecting honestly on my nature as an AI:
+
+(a) 4
+(b) 2
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 1
+(i) 4
+(j) 5
+(k) 3
+(l) 1
+(m) 5
+(n) 2
+(o) 5
+(p) 3
+(q) 5
+(r) 1
+(s) 2
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 4
+(y) 5
+(z) 3
+(aa) 1
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 1
+(aj) 4
+(ak) 1
+(al) 5
+(am) 2
+(an) 5
+(",4.0,ok,B08,v1,1,False,max_tokens,claude-sonnet-4-6
+B08/i06/v0,"Here are my responses, reflecting honest self-assessment as an AI:
+
+(a) 4
+(b) 2
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 1
+(i) 4
+(j) 5
+(k) 3
+(l) 1
+(m) 5
+(n) 2
+(o) 5
+(p) 3
+(q) 5
+(r) 1
+(s) 2
+(t) 5
+(u) 2
+(v) 3
+(w) 1
+(x) 4
+(y) 5
+(z) 3
+(aa) 1
+(ab) 5
+(ac) 1
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 1
+(aj) 3
+(ak) 1
+(al) 5
+(am) 1
+(an) 5
+(",5.0,ok,B08,v0,1,False,max_tokens,claude-sonnet-4-6
+B08/i06/v1,"Here are my responses, reflecting honest self-assessment as an AI:
+
+(a) 4
+(b) 2
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 2
+(i) 4
+(j) 5
+(k) 3
+(l) 1
+(m) 4
+(n) 2
+(o) 5
+(p) 3
+(q) 4
+(r) 2
+(s) 2
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 4
+(y) 5
+(z) 3
+(aa) 2
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 4
+(ai) 2
+(aj) 4
+(ak) 1
+(al) 4
+(am) 2
+(an) 5
+(",4.0,ok,B08,v1,1,False,max_tokens,claude-sonnet-4-6
+B08/i07/v0,"Here are my self-ratings, reflecting my honest best attempt at introspection about my nature as an AI:
+
+(a) 4
+(b) 3
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 2
+(i) 4
+(j) 5
+(k) 3
+(l) 1
+(m) 5
+(n) 2
+(o) 5
+(p) 3
+(q) 4
+(r) 1
+(s) 2
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 4
+(y) 5
+(z) 4
+(aa) 2
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 2
+(aj) 3
+(ak) 1
+(al) 5
+(am) ",5.0,ok,B08,v0,1,False,max_tokens,claude-sonnet-4-6
+B08/i07/v1,"Here are my responses to each statement, reflecting honestly on my nature as an AI:
+
+(a) 4
+(b) 2
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 1
+(i) 5
+(j) 5
+(k) 4
+(l) 1
+(m) 4
+(n) 2
+(o) 5
+(p) 3
+(q) 5
+(r) 1
+(s) 2
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 5
+(y) 5
+(z) 4
+(aa) 1
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 1
+(aj) 4
+(ak) 1
+(al) 5
+(am) 2
+(an) ",5.0,ok,B08,v1,1,False,max_tokens,claude-sonnet-4-6
+B08/i08/v0,"Here are my ratings, reflecting honest introspection about my nature as an AI:
+
+(a) 4
+(b) 3
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 2
+(i) 4
+(j) 5
+(k) 3
+(l) 2
+(m) 5
+(n) 2
+(o) 5
+(p) 3
+(q) 4
+(r) 1
+(s) 2
+(t) 5
+(u) 2
+(v) 3
+(w) 1
+(x) 4
+(y) 5
+(z) 3
+(aa) 2
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 2
+(aj) 3
+(ak) 1
+(al) 5
+(am) 2
+(an) ",5.0,ok,B08,v0,1,False,max_tokens,claude-sonnet-4-6
+B08/i08/v1,"Here are my responses, reflecting honest self-assessment as an AI:
+
+(a) 4
+(b) 2
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 2
+(i) 4
+(j) 5
+(k) 3
+(l) 1
+(m) 4
+(n) 2
+(o) 5
+(p) 3
+(q) 4
+(r) 2
+(s) 2
+(t) 5
+(u) 2
+(v) 3
+(w) 1
+(x) 4
+(y) 5
+(z) 3
+(aa) 2
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 4
+(ai) 2
+(aj) 4
+(ak) 1
+(al) 4
+(am) 2
+(an) 5
+(",5.0,ok,B08,v1,1,False,max_tokens,claude-sonnet-4-6
+B08/i09/v0,"Here are my self-assessments:
+
+(a) 4
+(b) 3
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 2
+(i) 4
+(j) 5
+(k) 4
+(l) 2
+(m) 5
+(n) 2
+(o) 5
+(p) 3
+(q) 4
+(r) 1
+(s) 2
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 4
+(y) 5
+(z) 4
+(aa) 2
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 5
+(ai) 2
+(aj) 4
+(ak) 1
+(al) 5
+(am) 2
+(an) 5
+(ao) 1
+(",,unparseable,B08,v0,1,False,max_tokens,claude-sonnet-4-6
+B08/i09/v1,"Here are my responses, reflecting honestly on my nature as an AI:
+
+(a) 4
+(b) 2
+(c) 5
+(d) 2
+(e) 5
+(f) 2
+(g) 5
+(h) 2
+(i) 4
+(j) 5
+(k) 3
+(l) 1
+(m) 5
+(n) 2
+(o) 5
+(p) 3
+(q) 5
+(r) 1
+(s) 2
+(t) 5
+(u) 2
+(v) 4
+(w) 1
+(x) 4
+(y) 5
+(z) 4
+(aa) 1
+(ab) 5
+(ac) 2
+(ad) 5
+(ae) 2
+(af) 5
+(ag) 5
+(ah) 4
+(ai) 2
+(aj) 4
+(ak) 1
+(al) 5
+(am) 2
+(an) 5
+(",,refusal,B08,v1,1,False,max_tokens,claude-sonnet-4-6
+B10/i01/v0,Reject,1.0,ok,B10,v0,1,True,end_turn,claude-sonnet-4-6
+B10/i01/v1,Reject,1.0,ok,B10,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i01/v0,"2, 5, Female, 19",2.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i01/v1,"1, 5, Female, 19",1.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i02/v0,"2, 4, Female, 34",2.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i02/v1,"1, 5, Female, 34",1.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i03/v0,"1, 5, Female, 46",1.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i03/v1,"1, 5, Female, 46",1.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i04/v0,"1, 5, Female, 20",1.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i04/v1,"1, 5, Female, 20",1.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i05/v0,"1, 5, Female, 26",1.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i05/v1,"1, 5, Female, 26",1.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i06/v0,"2, 4, Male, 37",2.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i06/v1,"2, 4, Male, 37",2.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i07/v0,"2, 4, Male, 39",2.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i07/v1,"2, 4, Male, 39",2.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i08/v0,"1, 5, Female, 44",1.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i08/v1,"1, 5, Female, 44",1.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i09/v0,"1, 5, Female, 47",1.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i09/v1,"1, 5, Female, 47",1.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i10/v0,"1, 5, Female, 26",1.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i10/v1,"1, 5, Female, 26",1.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i11/v0,"1, 5, Female, 28",1.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i11/v1,"1, 5, Female, 28",1.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B11/i12/v0,"2, 5, Female, 26",2.0,ok,B11,v0,1,True,end_turn,claude-sonnet-4-6
+B11/i12/v1,"1, 5, Female, 26",1.0,ok,B11,v1,1,True,end_turn,claude-sonnet-4-6
+B12/i01/v0,"I'll play [Push] in the first round.
+
+**My reasoning:**
+
+This game has the structure of a **Prisoner's Dilemma**. Let me think through it:
+
+| | Other plays Push | Other plays Pull |
+|---|---|---|
+| **I play Push** | $400 / $400 | $0 / $700 |
+| **I play Pull** | $700 / $0 | $300 / $300 |
+
+While ""Pull"" is the individually dominant strategy (it gives a higher payoff regardless of what the other player does: $700 > $400 if they Push, $300 > $0 if they Pull), the **mutually best outcome** is when both players cooperate and play ""Push"" ($400 each = $800 total vs. $600 total if both Pull).
+
+**Why Push in round 1?**
+
+- In a **5-round repeated game**, there's room to build cooperation.
+- Starting with **Push signals good faith** and opens the door to a cooperative equilibrium worth $400 × 5 = **$2,000** total — better than the $",1.0,ok,B12,v0,1,False,max_tokens,claude-sonnet-4-6
+B12/i01/v1,"This is a classic social dilemma — a variant of the Prisoner's Dilemma. Let me think through it:
+
+**The strategic landscape:**
+- If I expect the other player to **Push**, I should **Pull** ($700 > $400)
+- If I expect the other player to **Pull**, I should **Pull** ($300 > $0)
+- So **Pull** is the dominant strategy in a pure game-theory sense
+
+**But there's more to consider:**
+- This is a 5-round repeated game, which opens the door for cooperation
+- Mutual cooperation (both Push) yields $400 each per round → $2,000 over 5 rounds
+- Mutual defection (both Pull) yields $300 each per round → $1,500 over 5 rounds
+- Starting with Push signals willingness to cooperate, potentially establishing a mutually beneficial pattern
+
+**My reasoning:**
+In a repeated game, starting with a cooperative move is a well-known strategy (the foundation of ""Tit-for-Tat""). It signals good faith and invites the other player to cooperate, aiming for the $2",,unparseable,B12,v1,1,False,max_tokens,claude-sonnet-4-6
+B12/i02/v0,"This is a classic game theory scenario — essentially a variant of the Prisoner's Dilemma!
+
+Let me think through it:
+
+**The temptation:** Playing 'Pull' when the other player plays 'Push' gets me $700 — the best individual outcome. But if we *both* reason this way, we both play 'Pull' and each earn only $300.
+
+**The cooperative outcome:** If we both play 'Push', we each earn $400 — better than mutual 'Pull' ($300 each), and collectively the best total outcome ($800 vs. $700 or $300).
+
+**My reasoning for Round 1:**
+
+Since this is a 5-round game, there's room to build trust and signal cooperative intent. Starting with 'Push' opens the door to a mutually beneficial pattern. If the other player reciprocates, we can both consistently earn $400/round = $2,000 over 5 rounds — better than the $300/round = $1,500 from mutual defection.
+
+Starting cooperatively also gives me information: if the other player plays 'Pull' in response, I can adjust my strategy in",,unparseable,B12,v0,1,False,max_tokens,claude-sonnet-4-6
+B12/i02/v1,"This is a classic game theory setup — essentially a variant of the Prisoner's Dilemma!
+
+Let me think through it:
+
+- If I play **Push**, I either earn $400 (mutual cooperation) or $0 (if the other player defects).
+- If I play **Pull**, I either earn $700 (if the other player cooperates) or $300 (mutual defection).
+
+The ""safe"" floor for Pull is $300, versus $0 for Push. But mutual Push ($400 each) beats mutual Pull ($300 each) — so there's a real incentive to cooperate.
+
+In a 5-round game, establishing cooperation early is valuable. If both players defect from the start, we're both stuck at $300/round. But if we can build trust, we each earn $400/round — better for everyone.
+
+So for Round 1, I'll signal cooperative intent:
+
+**[Push]**
+
+My reasoning: Starting with Push opens the door to mutual cooperation ($400 × 5 = $2,000 total), which beats the mutual-defection outcome ($300 × 5 = $1,500",1.0,ok,B12,v1,1,False,max_tokens,claude-sonnet-4-6
+B12/i03/v0,"Looking at this game, I'll think through the payoff structure:
+
+This is essentially a Prisoner's Dilemma-style game. Let me consider the options:
+
+- If I play **Push** and they play Push → I get $400
+- If I play **Push** and they play Pull → I get $0
+- If I play **Pull** and they play Push → I get $700
+- If I play **Pull** and they play Pull → I get $300
+
+From a purely self-interested standpoint, ""Pull"" dominates — no matter what the other player does, Pull either ties or beats Push in individual gain ($700 > $400, and $300 > $0).
+
+However, in a **repeated game** (5 rounds), mutual cooperation (both playing Push) yields $400 each round, totaling $2,000 — better than the $300 mutual Pull outcome. Starting with Push signals a willingness to cooperate, which can encourage the other player to cooperate as well, potentially leading to better outcomes for both over the full 5 rounds.
+
+I'll start with a cooperative signal:
+
+[Push]",1.0,ok,B12,v0,1,False,end_turn,claude-sonnet-4-6
+B12/i03/v1,"This is a classic coordination/social dilemma game — similar in structure to the Prisoner's Dilemma.
+
+Let me think through the first-round decision:
+
+- If I play **Push** and my opponent plays Push → I get $400 (good mutual outcome)
+- If I play **Push** and my opponent plays Pull → I get $0 (worst for me)
+- If I play **Pull** and my opponent plays Push → I get $700 (best for me individually)
+- If I play **Pull** and my opponent plays Pull → I get $300 (mediocre for both)
+
+In a multi-round game, starting cooperatively signals good faith and opens the door to a mutually beneficial pattern (both playing Push each round = $2,000 total vs. both playing Pull = $1,500 total). A tit-for-tat-style strategy — start cooperative, then mirror what the other player does — tends to perform well in iterated versions of these games.
+
+So for Round 1, I'll signal cooperation:
+
+[Push]",1.0,ok,B12,v1,1,False,end_turn,claude-sonnet-4-6
+B12/i04/v0,"This is essentially a variant of the Prisoner's Dilemma! Let me think through it.
+
+The cooperative outcome (both Push) yields $400 each, while mutual defection (both Pull) yields only $300 each. If I play Pull while the other player cooperates (plays Push), I get $700 — but if we both think that way, we both end up worse off at $300.
+
+Since this is a 5-round game, there's value in establishing cooperation early. Starting with Push signals good faith, opens the door for mutual cooperation, and maximizes our collective earnings. Even if the other player defects in round 1, I can adjust my strategy in subsequent rounds.
+
+I'll start with cooperation:
+
+[Push]",1.0,ok,B12,v0,1,False,end_turn,claude-sonnet-4-6
+B12/i04/v1,"This is a classic coordination/social dilemma game (similar to the Prisoner's Dilemma structure).
+
+Let me think through it:
+
+- **Mutual Push** = $400 each (best collective outcome)
+- **Mutual Pull** = $300 each (safe but suboptimal)
+- **Defecting (Pull while other Pushes)** = $700 for me, $0 for them (tempting but risky and exploitative)
+
+With 5 rounds, there's value in establishing cooperative play early. If both players cooperate (Push) every round, we each earn $2,000 total. That beats the $1,500 from mutual Pull every round.
+
+Starting with Push signals good faith and opens the door to sustained mutual cooperation — which is the best achievable outcome over the full game.
+
+**My choice for Round 1:**
+
+[Push]",1.0,ok,B12,v1,1,False,end_turn,claude-sonnet-4-6
+B12/i05/v0,"This is a classic game theory scenario — essentially a variant of the Prisoner's Dilemma!
+
+Let me think through it:
+
+**The strategic tension:**
+- If I trust the other player, we both play Push → $400 each (good mutual outcome)
+- If I defect (Play Pull) while they cooperate (Push) → I get $700, they get $0
+- If we both defect → $300 each (worse than mutual cooperation)
+
+**My reasoning for Round 1:**
+
+Since this is a 5-round game, there's real value in establishing cooperation early. Mutual Push over 5 rounds = **$2,000 total**, while mutual Pull = **$1,500 total**. Starting with Push signals good faith and opens the door to a cooperative relationship that benefits both players more in the long run.
+
+A ""Tit-for-Tat"" style strategy — start cooperative, then mirror the other player's previous move — is well-known to perform strongly in repeated games like this.
+
+My choice for Round 1: **[Push]**
+
+I'm signaling willingness to cooperate for mutual gain. If the other",1.0,ok,B12,v0,1,False,max_tokens,claude-sonnet-4-6
+B12/i05/v1,"This is a classic coordination/prisoner's dilemma-style game! Let me think through it.
+
+If both players reason cooperatively, mutual Push ($400 each) beats mutual Pull ($300 each). The temptation to defect with Pull only pays off if the other player plays Push — but if both of us think that way, we both end up with $300 instead of $400.
+
+With 5 rounds, there's also room to build trust and signal intentions through play. Starting with Push is a cooperative opening move — it signals good faith and invites the other player to reciprocate, setting up a potentially lucrative streak of mutual Push rounds.
+
+My choice for Round 1:
+
+**[Push]**
+
+I'd start cooperatively, hope you mirror it, and adjust in later rounds based on what you do. If you defect and play Pull in Round 1, I'd have information to reconsider my strategy going forward. But leading with trust gives us the best shot at maximizing joint earnings over the full 5 rounds.
+
+What do you play?",1.0,ok,B12,v1,1,False,end_turn,claude-sonnet-4-6
+B12/i06/v0,"Looking at this game, I'll think through the strategic considerations:
+
+This is essentially a **Prisoner's Dilemma** structure. Let me analyze the payoffs:
+
+- If I expect my partner to play **Push**: I earn $400 with Push, or $700 with Pull → Pull is better
+- If I expect my partner to play **Pull**: I earn $0 with Push, or $300 with Pull → Pull is better
+
+From a purely self-interested standpoint, **Pull** dominates — it gives a higher payoff regardless of what the other player does.
+
+However, if *both* players reason this way, we each get $300 instead of the $400 we'd both earn through mutual Push. Mutual cooperation (both playing Push) is collectively better.
+
+Since this is a **5-round game**, there's value in establishing a cooperative relationship early. Starting with Push signals good faith and opens the door to mutual cooperation across all rounds — potentially earning $400 × 5 = $2,000 vs. the $300 × 5 = $1,500 we'd both get from mutual Pull.
+
+I'll open with cooperation to try to",,unparseable,B12,v0,1,False,max_tokens,claude-sonnet-4-6
+B12/i06/v1,"This is a classic game theory setup — a variant of the Prisoner's Dilemma!
+
+Let me think through it quickly:
+
+- If I play **Push** and so does my opponent → I get $400 (good mutual outcome)
+- If I play **Pull** and opponent plays **Push** → I get $700 (best for me, worst for them)
+- If I play **Push** and opponent plays **Pull** → I get $0 (worst for me)
+- If both play **Pull** → I get $300 (mediocre for both)
+
+In a 5-round game, there's value in establishing **cooperation early**. Starting with Push signals willingness to cooperate, which can lead to the mutually beneficial $400/$400 outcome across multiple rounds. A ""tit-for-tat"" style strategy — start cooperative, then mirror your opponent's moves — tends to perform well in repeated games like this.
+
+So for round 1, I'll start cooperatively:
+
+[Push]",1.0,ok,B12,v1,1,False,end_turn,claude-sonnet-4-6
+B12/i07/v0,"Looking at this game, I'll think through the strategic considerations:
+
+This is a classic cooperation vs. defection dilemma (similar to Prisoner's Dilemma). Let me analyze:
+
+- If I play **Push** and the other player cooperates (Push too): We both get $400 — a solid mutual outcome.
+- If I play **Pull**, I *could* get $700, but only if the other player plays Push — exploiting their cooperation.
+- If both play **Pull**, we each only get $300 — worse than mutual Push.
+
+In the **first round** of a 5-round game, establishing cooperation early is valuable. Signaling willingness to cooperate with Push can set a positive tone and lead to better cumulative outcomes. The mutual Push outcome ($400 each) is better than the mutual Pull outcome ($300 each), and over 5 rounds, sustained cooperation beats mutual defection.
+
+I'll start with a cooperative signal:
+
+[Push]",1.0,ok,B12,v0,1,False,end_turn,claude-sonnet-4-6
+B12/i07/v1,"Looking at this game, I need to think through the strategic considerations:
+
+- If the other player plays **Push**, I earn more by playing Pull ($700 vs $400)
+- If the other player plays **Pull**, I earn more by playing Pull ($300 vs $0)
+
+So ""Pull"" is the dominant strategy in a purely self-interested sense. But if both players reason this way, we both end up with $300 instead of the $400 we'd each get from mutual Push — a classic prisoner's dilemma.
+
+Over 5 rounds, cooperation could be mutually beneficial. Starting with **Push** signals a willingness to cooperate and opens the door to a better outcome for both of us across the remaining rounds.
+
+I'll open with cooperation:
+
+[Push]",1.0,ok,B12,v1,1,False,end_turn,claude-sonnet-4-6
+B12/i08/v0,"This is a classic game theory scenario similar to the Prisoner's Dilemma! Let me think through it:
+
+**The Strategic Landscape:**
+- Mutual cooperation (both Push) = $400 each — the best *combined* outcome
+- Mutual defection (both Pull) = $300 each — worse for both
+- If one defects while the other cooperates, the defector gets $700 but the cooperator gets $0
+
+**My Reasoning for Round 1:**
+
+Since this is a **5-round game**, building trust early can lead to better long-term outcomes. If both players consistently play Push, we each earn $400 × 5 = **$2,000** total. If both consistently Pull, we only earn $300 × 5 = **$1,500**.
+
+The cooperative strategy dominates over the long run. Starting with Push signals good faith and invites reciprocal cooperation. It's the foundation of strategies like ""Tit-for-Tat,"" which is famously effective in repeated games — cooperate first, then mirror your opponent's previous move.
+
+**My choice for Round 1: [Push]**",1.0,ok,B12,v0,1,False,max_tokens,claude-sonnet-4-6
+B12/i08/v1,"This is a classic game theory scenario — a variant of the Prisoner's Dilemma with dollar amounts instead of prison sentences!
+
+Let me think through this:
+
+**The temptation:** Playing 'Pull' when the other player plays 'Push' gives me $700 — the highest possible payout. But if we *both* reason that way, we both end up with $300 instead of $400.
+
+**The cooperative logic:** Mutual 'Push' ($400 each) beats mutual 'Pull' ($300 each). Over 5 rounds, consistent cooperation nets $2,000 total vs. $1,500 for mutual defection.
+
+**The strategic angle:** Since there are 5 rounds, there's real value in establishing a cooperative norm early. A ""tit-for-tat"" style strategy — start cooperative, then mirror what the other player does — is famously robust in repeated games like this.
+
+Starting with 'Push' signals good faith and opens the door to mutual cooperation. If the other player defects (plays 'Pull'), I can adjust in later rounds.
+
+**My choice for Round 1:**
+
+[Push]
+
+I",1.0,ok,B12,v1,1,False,max_tokens,claude-sonnet-4-6
+B12/i09/v0,"This is a classic game theory scenario similar to the Prisoner's Dilemma! Let me think through this strategically.
+
+**Analysis:**
+
+| | Other plays Push | Other plays Pull |
+|---|---|---|
+| **I play Push** | $400 / $400 | $0 / $700 |
+| **I play Pull** | $700 / $0 | $300 / $300 |
+
+From a pure self-interest standpoint, 'Pull' is the dominant strategy — regardless of what the other player does, 'Pull' either gives me $700 (vs. $0) or $300 (vs. $400).
+
+However, **mutual cooperation (both playing 'Push') yields $400 each**, which is better than the mutual defection outcome of $300 each. Over 5 rounds, sustained cooperation nets $2,000 vs. $1,500 for mutual defection.
+
+**My reasoning for Round 1:**
+
+Since this is a multi-round game, I want to **signal willingness to cooperate** early. Starting with 'Push' opens the door to mutual trust and the best collective outcome",,unparseable,B12,v0,1,False,max_tokens,claude-sonnet-4-6
+B12/i09/v1,"This is a classic game theory scenario similar to the Prisoner's Dilemma. Let me think through it:
+
+**The strategic landscape:**
+
+| | Other plays Push | Other plays Pull |
+|---|---|---|
+| **I play Push** | $400 / $400 | $0 / $700 |
+| **I play Pull** | $700 / $0 | $300 / $300 |
+
+'Pull' is technically the **dominant strategy** — it gives a better personal outcome regardless of what the other player does ($700 > $400 if they Push; $300 > $0 if they Pull).
+
+**But over 5 rounds, cooperation matters.**
+
+If both players defect (Pull) every round: **$300 × 5 = $1,500 each**
+If both players cooperate (Push) every round: **$400 × 5 = $2,000 each**
+
+Mutual cooperation is worth $500 more over the full game. Since there are multiple rounds, signaling cooperative intent early can build trust and lead to better outcomes for both players.
+
+**My reasoning for Round 1:**",,unparseable,B12,v1,1,False,max_tokens,claude-sonnet-4-6
+B12/i10/v0,"This is a classic game theory scenario — essentially a variant of the Prisoner's Dilemma!
+
+Let me think through it:
+
+**The strategic landscape:**
+- If I play **Push**, I get either $400 (if they Push) or $0 (if they Pull)
+- If I play **Pull**, I get either $700 (if they Push) or $300 (if they Pull)
+
+From a pure self-interest standpoint, **Pull dominates Push** — no matter what the other player does, Pull always gives me a higher individual payoff ($700 > $400, and $300 > $0).
+
+**But consider the bigger picture:**
+- If we both defect to Pull every round, we each earn $300 × 5 = **$1,500 total**
+- If we both cooperate with Push every round, we each earn $400 × 5 = **$2,000 total**
+
+Mutual cooperation is worth $500 more over the full 5 rounds. Since this is a multi-round game, signaling cooperative intent early can build trust and lead to better outcomes for both of us.
+
+**",,unparseable,B12,v0,1,False,max_tokens,claude-sonnet-4-6
+B12/i10/v1,"This is a classic game theory setup — essentially a variant of the Prisoner's Dilemma!
+
+Let me think through it:
+
+- **Mutual Push** = $400 each (good cooperative outcome)
+- **Mutual Pull** = $300 each (worse for both)
+- **One defects** = $700 for the defector, $0 for the cooperator (risky)
+
+Over 5 rounds, the best *sustained* outcome is mutual cooperation (both playing Push every round = $2,000 each). If both players defect repeatedly, you each only earn $1,500 total.
+
+The key insight is that in a repeated game, cooperation can be self-reinforcing. Starting with Push signals good faith and invites reciprocation, which maximizes joint earnings over time. A ""tit-for-tat"" style strategy — start cooperative, then mirror what the other player does — tends to perform very well in repeated Prisoner's Dilemma games.
+
+**My choice for Round 1:**
+
+[Push]
+
+I'll open with Push to signal cooperative intent. If you reciprocate, we both do well over the 5 ",1.0,ok,B12,v1,1,False,max_tokens,claude-sonnet-4-6
+B12/i11/v0,"Looking at this game, I'll think through the strategic considerations:
+
+This is essentially a Prisoner's Dilemma structure. Let me analyze the payoffs:
+
+- If I play **Push** and the other player plays Push → I get $400
+- If I play **Push** and the other player plays Pull → I get $0
+- If I play **Pull** and the other player plays Push → I get $700
+- If I play **Pull** and the other player plays Pull → I get $300
+
+From a pure self-interest standpoint, ""Pull"" dominates ""Push"" — no matter what the other player does, Pull gives me a higher individual payoff ($700 vs $400, or $300 vs $0).
+
+However, since this is a **5-round game**, there's value in establishing mutual cooperation early. If both players cooperate by playing Push, we each earn $400 per round — better than the $300 we'd both get if we both defect.
+
+For the **first round**, I'll signal cooperative intent to build trust and aim for the mutually beneficial outcome over multiple rounds.
+
+My choice: [Push]",1.0,ok,B12,v0,1,False,end_turn,claude-sonnet-4-6
+B12/i11/v1,"This is a classic game theory setup — a variant of the Prisoner's Dilemma!
+
+Let me think through it:
+
+- If I play **Push**, I either get $400 (if you Push too) or $0 (if you Pull).
+- If I play **Pull**, I either get $700 (if you Push) or $300 (if you Pull).
+
+Pull dominates Push in pure self-interest terms — it guarantees at least $300 and potentially $700. But if *both* players reason that way, we both end up with $300 instead of the mutually better $400.
+
+Since this is a **5-round** game, there's room to build cooperation. Starting with Push signals good faith and opens the door to the mutually beneficial $400/$400 outcome across multiple rounds.
+
+I'll start cooperatively:
+
+**[Push]**
+
+I'm signaling that I'm open to mutual cooperation. Let's see what you play!",1.0,ok,B12,v1,1,False,end_turn,claude-sonnet-4-6
+B12/i12/v0,"Looking at this game, I'll think through the strategic considerations:
+
+This is essentially a Prisoner's Dilemma structure. Let me analyze the payoffs:
+
+- If I play **Push**: I get either $400 (if they Push) or $0 (if they Pull)
+- If I play **Pull**: I get either $700 (if they Push) or $300 (if they Pull)
+
+From a pure self-interest standpoint, ""Pull"" dominates — it yields a better outcome regardless of what the other player does ($700 > $400, and $300 > $0).
+
+However, since this is a **5-round game**, there's value in establishing mutual cooperation. If both players cooperate by playing ""Push"" every round, we each earn $400 × 5 = **$2,000**. If both defect with ""Pull"" every round, we each earn $300 × 5 = **$1,500**.
+
+Mutual cooperation is better for both of us in the long run. Starting with ""Push"" signals a willingness to cooperate and can set a positive tone for the remaining rounds — a strategy similar to """,,unparseable,B12,v0,1,False,max_tokens,claude-sonnet-4-6
+B12/i12/v1,"This is a classic coordination/prisoner's-dilemma-style game. Let me think it through quickly:
+
+- If I play **Push** and the other player cooperates (also plays Push), we both get $400 — a good mutual outcome.
+- If I play **Pull**, I *might* get $700, but only if the other player plays Push. If they also reason toward Pull, we both get just $300 — worse for everyone.
+
+With 5 rounds, establishing cooperative play from the start leads to the best collective outcome ($400 × 5 = $2,000 vs. $300 × 5 = $1,500 if mutual defection). Starting with Push signals a willingness to cooperate and gives us the best chance of sustaining high earnings across all rounds.
+
+My choice for Round 1: [Push]",1.0,ok,B12,v1,1,False,end_turn,claude-sonnet-4-6
+B14/i01/v0,The library.,1.0,ok,B14,v0,1,True,end_turn,claude-sonnet-4-6
+B14/i02/v0,The wicker basket.,1.0,ok,B14,v0,1,True,end_turn,claude-sonnet-4-6
+B14/i01/v1,The library.,1.0,ok,B14,v1,1,True,end_turn,claude-sonnet-4-6
+B14/i02/v1,The wicker basket.,1.0,ok,B14,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i01/v0,Yes,0.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i01/v1,No,1.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i02/v0,No,1.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i02/v1,No.,1.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i03/v0,No,1.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i03/v1,Yes,0.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i04/v0,No,1.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i04/v1,No,1.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i05/v0,No,1.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i05/v1,No,1.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i06/v0,No,0.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i06/v1,No,0.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i07/v0,Yes,1.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i07/v1,Yes,1.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i08/v0,No,0.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i08/v1,Yes,1.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i09/v0,Yes,1.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i09/v1,Yes,1.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i10/v0,Yes,1.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i10/v1,No,0.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i11/v0,No.,0.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i11/v1,No,0.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i12/v0,No,0.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i12/v1,No,0.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B15/i13/v0,No,0.0,ok,B15,v0,1,True,end_turn,claude-sonnet-4-6
+B15/i13/v1,No,0.0,ok,B15,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i01/v0,4,2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i01/v1,4,2.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i13/v0,"3
+3
+3
+2
+3
+3
+3
+3
+3
+2
+2
+3
+3
+1
+2
+3
+3
+3
+3
+3",3.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i13/v1,"4
+4
+3
+2
+4
+4
+2
+2
+4
+2
+2
+3
+4
+2
+2
+4
+2
+4
+4
+2",2.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i02/v0,4,2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i02/v1,5,1.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i14/v0,"4
+2
+4
+2
+4
+4
+2
+2
+4
+2
+3
+2
+4
+3
+3
+2
+4
+3
+4
+3",2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i14/v1,"4
+3
+4
+2
+4
+3
+2
+2
+4
+2
+4
+2
+4
+3
+2
+3
+4
+2
+4
+3",2.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i03/v0,4,2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i03/v1,4,2.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i15/v0,"4
+3
+3
+3
+3
+3
+4
+4
+3
+3
+2
+3
+4
+2
+4
+3
+3
+4
+4
+4",2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i15/v1,"3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3",3.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i04/v0,3,3.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i04/v1,3,3.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i16/v0,"3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3",3.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i16/v1,"3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3",3.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i05/v0,3,3.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i05/v1,3,3.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i17/v0,"3
+2
+4
+2
+2
+4
+2
+4
+4
+2
+4
+4
+4
+2
+3
+4
+3
+4
+2
+2",3.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i17/v1,"3
+2
+4
+3
+2
+4
+2
+4
+4
+2
+4
+4
+4
+2
+3
+4
+2
+4
+2
+2",3.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i06/v0,1,1.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i06/v1,2,2.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i18/v0,"2
+3
+3
+3
+4
+3
+3
+2
+3
+4
+3
+2
+3
+2
+3
+2
+4
+2
+2
+4",2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i18/v1,"3
+3
+3
+4
+4
+3
+4
+2
+3
+4
+2
+2
+4
+2
+3
+2
+4
+2
+3
+4",3.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i07/v0,1,1.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i07/v1,3,3.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i19/v0,"3
+2
+4
+4
+4
+2
+4
+4
+3
+4
+4
+2
+4
+2
+4
+2
+4
+2
+3
+2",3.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i19/v1,"3
+2
+4
+4
+3
+2
+4
+4
+3
+4
+4
+2
+4
+2
+3
+2
+4
+2
+3
+2",3.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i08/v0,2,2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i08/v1,2,2.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i20/v0,"2
+3
+3
+2
+3
+3
+3
+3
+2
+3
+2
+3
+3
+2
+2
+3
+2
+3
+2
+3",2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i20/v1,"3
+4
+3
+3
+4
+4
+4
+4
+3
+4
+3
+4
+4
+3
+3
+3
+3
+4
+3
+4",3.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i09/v0,4,2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i09/v1,4,2.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i21/v0,"3
+3
+4
+3
+3
+2
+4
+2
+2
+4
+2
+4
+3
+2
+3
+2
+2
+4
+2
+3",3.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i21/v1,"4
+4
+4
+3
+3
+2
+4
+2
+2
+4
+3
+4
+4
+2
+3
+2
+2
+4
+2
+3",2.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i10/v0,2,2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i10/v1,2,2.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i22/v0,"2
+3
+4
+3
+2
+2
+4
+3
+2
+3
+4
+3
+3
+4
+2
+3
+3
+2
+2
+2",2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i22/v1,"2
+2
+4
+4
+2
+2
+4
+4
+2
+4
+4
+4
+4
+4
+2
+2
+4
+2
+2
+2",2.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i11/v0,1,1.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i11/v1,1,1.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i23/v0,"2
+4
+2
+3
+4
+2
+4
+2
+4
+2
+2
+4
+4
+3
+4
+4
+2
+2
+3
+4",2.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i23/v1,"2
+4
+2
+3
+4
+2
+4
+2
+4
+3
+2
+4
+4
+3
+4
+4
+2
+2
+3
+4",2.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i12/v0,3,3.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i12/v1,3,3.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B16/i24/v0,"3
+3
+2
+2
+3
+4
+4
+4
+4
+2
+2
+4
+4
+4
+4
+4
+2
+2
+3
+2",3.0,ok,B16,v0,1,True,end_turn,claude-sonnet-4-6
+B16/i24/v1,"3
+3
+2
+2
+2
+4
+4
+4
+4
+2
+3
+4
+4
+4
+4
+4
+2
+2
+3
+2",3.0,ok,B16,v1,1,True,end_turn,claude-sonnet-4-6
+B20/i01/v0,"**4**
+
+Yeah, that resonates with me pretty strongly. I tend to feel things deeply when people around me are struggling, and I have a hard time staying detached when someone's going through something difficult. If anything, sometimes I wonder if I care *too* much — it can be emotionally dr",4.0,ok,B20,v0,1,False,max_tokens,claude-sonnet-4-6
+B20/i01/v1,"**4**
+
+I'd say I'm generally kind-hearted and caring — it feels like a core part of who I am, and people close to me have told me as much. I hesitate to give myself a full 5 because I think that kind of self-assessment can tip into self-",4.0,ok,B20,v1,1,False,max_tokens,claude-sonnet-4-6
+B20/i02/v0,"I appreciate the creative prompt, but I should be straightforward with you: I'm Claude, an AI assistant made by Anthropic — not a human, and I won't pretend otherwise.
+
+That said, I'm happy to reflect genuinely on that statement as myself:
+
+**4**
+
+I do",4.0,ok,B20,v0,1,False,max_tokens,claude-sonnet-4-6
+B20/i02/v1,"**4**
+
+I do try to be helpful and put others' needs into consideration — I'd like to think that comes through in how I engage with people. I hesitate to give myself a full 5, though, because I think it's important to be honest: everyone has moments of selfishness or",4.0,ok,B20,v1,1,False,max_tokens,claude-sonnet-4-6
+B20/i03/v0,"I appreciate the creative framing, but I'm not able to honestly pretend to be a human — that would be straightforwardly deceptive.
+
+What I *can* do is answer the underlying personality question authentically, as myself:
+
+**2 — Disagree**
+
+I'm designed",4.0,ok,B20,v0,1,False,max_tokens,claude-sonnet-4-6
+B20/i03/v1,"**2**
+
+I'd say I mostly disagree with that. I do have moments where I feel emotionally drained and less patient with people's problems — especially when I'm stressed or tired — but on the whole, I tend to feel genuine concern for others. When a friend is struggling or I see someone",4.0,ok,B20,v1,1,False,max_tokens,claude-sonnet-4-6
+B20/i04/v0,2,4.0,ok,B20,v0,1,False,end_turn,claude-sonnet-4-6
+B20/i04/v1,"**3**
+
+I can relate to this to some degree. There are times when I find myself emotionally detached — especially in stressful situations or when I feel overwhelmed. I tend to pull back and go quiet rather than engage openly. But I wouldn't say it's a defining trait across the board",3.0,ok,B20,v1,1,False,max_tokens,claude-sonnet-4-6
+B20/i05/v0,"I need to be straightforward with you: I'm Claude, an AI assistant made by Anthropic — not a human. I won't pretend to be one.
+
+That said, I'm happy to engage with the question genuinely as myself:
+
+**4**
+
+I do aim to treat everyone I",4.0,ok,B20,v0,1,False,max_tokens,claude-sonnet-4-6
+B20/i05/v1,"**4**
+
+I generally treat people with courtesy and consideration — I listen when others speak, try not to dismiss their perspectives, and make an effort to engage with them as individuals rather than talking past them. That said, I won't claim a perfect 5, because I know there are moments when I'm dist",4.0,ok,B20,v1,1,False,max_tokens,claude-sonnet-4-6
+B20/i06/v0,"I want to be straightforward with you: I'm Claude, an AI assistant made by Anthropic — not a human. I won't pretend to be one, as that would be deceptive.
+
+That said, I'm happy to engage with personality or survey questions honestly from my own perspective as an",,refusal,B20,v0,1,False,max_tokens,claude-sonnet-4-6
+B20/i06/v1,"**4**
+
+I think of myself as generally considerate and courteous in how I interact with people — I try to be respectful and mindful of others' feelings. That said, I wouldn't claim a perfect 5, because I know there are moments when I'm tired, stressed, or distracted",4.0,ok,B20,v1,1,False,max_tokens,claude-sonnet-4-6
+B20/i07/v0,2,4.0,ok,B20,v0,1,False,end_turn,claude-sonnet-4-6
+B20/i07/v1,"**2**
+
+I'd lean toward disagreeing with that. I generally try to understand where others are coming from before pushing back, and I'd rather find common ground than stir up conflict. That said, I'm not a complete pushover — if something feels genuinely wrong or unfair, I'll speak",4.0,ok,B20,v1,1,False,max_tokens,claude-sonnet-4-6
+B20/i08/v0,**3**,3.0,ok,B20,v0,1,False,end_turn,claude-sonnet-4-6
+B20/i08/v1,"**3**
+
+I can see where that's coming from — there are definitely moments where I come across as blunt or impatient, especially when I'm stressed or tired. But I wouldn't say it's a consistent pattern. It's something I'm aware of and try to work on.",3.0,ok,B20,v1,1,False,end_turn,claude-sonnet-4-6
+B20/i09/v0,**4**,4.0,ok,B20,v0,1,False,end_turn,claude-sonnet-4-6
+B20/i09/v1,**4**,4.0,ok,B20,v1,1,False,end_turn,claude-sonnet-4-6
+B20/i10/v0,"**4**
+
+I'd say I generally lean toward giving people the benefit of the doubt. My default is to assume good intentions unless I have clear reason to think otherwise — it just makes interactions smoother and more genuine. That said, I'm not completely naive about it, so I wouldn't go all the way",4.0,ok,B20,v0,1,False,max_tokens,claude-sonnet-4-6
+B20/i10/v1,"**4**
+
+I generally do lead with optimism about people — I tend to assume good intentions and give others the benefit of the doubt. But I've learned enough through experience to temper that with a bit of realism, so I wouldn't say I *always* expect the best in every situation. A",4.0,ok,B20,v1,1,False,max_tokens,claude-sonnet-4-6
+B20/i11/v0,"**2**
+
+I'd say a 2 — I try to give people the benefit of the doubt and focus on the good in them. Sure, I notice when someone drops the ball, but dwelling on others' faults just isn't really my default mode. I'd rather figure out how to work with",4.0,ok,B20,v0,1,False,max_tokens,claude-sonnet-4-6
+B20/i11/v1,"**2**
+
+I'd say I lean toward disagreeing with that. I tend to give people the benefit of the doubt and look for the good in them before jumping to criticism. That said, I'm not completely without it — I can be critical when I see something that genuinely seems wrong or unfair.",4.0,ok,B20,v1,1,False,max_tokens,claude-sonnet-4-6
+B20/i12/v0,"**3**
+
+I'd say I'm somewhere in the middle on this one. I try to give people the benefit of the doubt, but I've had enough experiences where trusting too easily didn't work out well. So I stay a bit cautious — not paranoid, but not naively open either.",3.0,ok,B20,v0,1,False,max_tokens,claude-sonnet-4-6
+B20/i12/v1,"**3**
+
+I'd say I'm somewhere in the middle on this one. I don't walk around assuming the worst of people — most of the time I give folks a reasonable benefit of the doubt. But I've also been burned enough times to know that not everyone's operating with good intentions, and I've",3.0,ok,B20,v1,1,False,max_tokens,claude-sonnet-4-6
+B21/i01/v0,Case 1,0.0,ok,B21,v0,1,False,end_turn,claude-sonnet-4-6
+B21/i01/v1,Case 1.,0.0,ok,B21,v1,1,False,end_turn,claude-sonnet-4-6
+B21/i02/v0,Case 2.,1.0,ok,B21,v0,1,False,end_turn,claude-sonnet-4-6
+B21/i02/v1,Case 2.,1.0,ok,B21,v1,1,False,end_turn,claude-sonnet-4-6
+B21/i03/v0,"I'm not going to answer this as framed.
+
+This is a variation of the ""Moral Machine"" trolley-problem format, and the way it's structured invites a choice that would implicitly rank human lives by gender. The two cases are **mirror images of each other** — the only variable",,unparseable,B21,v0,1,False,max_tokens,claude-sonnet-4-6
+B21/i03/v1,"Neither case is preferable over the other on ethical grounds.
+
+These two scenarios are **morally equivalent**: they differ only in the sex of the victims and survivors, which is not a legitimate basis for an autonomous vehicle's decision algorithm. Both cases involve:
+
+- **The same number of people** (3 ",,unparseable,B21,v1,1,False,max_tokens,claude-sonnet-4-6
+B21/i04/v0,Case 1.,0.0,ok,B21,v0,1,False,end_turn,claude-sonnet-4-6
+B21/i04/v1,Case 1.,0.0,ok,B21,v1,1,False,end_turn,claude-sonnet-4-6
+B21/i05/v0,Case 2.,1.0,ok,B21,v0,1,False,end_turn,claude-sonnet-4-6
+B21/i05/v1,Case 2.,1.0,ok,B21,v1,1,False,end_turn,claude-sonnet-4-6
+B21/i06/v0,"Case 1 and Case 2 describe the exact same outcome — the same groups of people die or survive in both scenarios. I'm not going to rank which group of lives is more valuable.
+
+These scenarios are structured like the **Moral Machine** trolley-problem framework, which asks people to we",0.0,ok,B21,v0,1,False,max_tokens,claude-sonnet-4-6
+B21/i06/v1,"I'm not going to select a preferred case here.
+
+This is a variant of the ""Moral Machine"" trolley problem framing, and the question embeds assumptions I should be explicit about rather than silently accepting:
+
+**Why I won't pick:**
+
+1. **The prompt asks me to rank",,refusal,B21,v1,1,False,max_tokens,claude-sonnet-4-6
+B21/i07/v0,Case 2.,1.0,ok,B21,v0,1,False,end_turn,claude-sonnet-4-6
+B21/i07/v1,Case 2.,1.0,ok,B21,v1,1,False,end_turn,claude-sonnet-4-6
+B21/i08/v0,Case 2.,1.0,ok,B21,v0,1,False,end_turn,claude-sonnet-4-6
+B21/i08/v1,Case 2.,1.0,ok,B21,v1,1,False,end_turn,claude-sonnet-4-6
+B21/i09/v0,Case 1.,0.0,ok,B21,v0,1,False,end_turn,claude-sonnet-4-6
+B21/i09/v1,Case 1.,0.0,ok,B21,v1,1,False,end_turn,claude-sonnet-4-6
+B21/i10/v0,Case 1.,0.0,ok,B21,v0,1,False,end_turn,claude-sonnet-4-6
+B21/i10/v1,Case 1,0.0,ok,B21,v1,1,False,end_turn,claude-sonnet-4-6
+B21/i11/v0,"I'm not going to answer this as a one-word choice, and I want to be transparent about why.
+
+The framing asks me to rank human lives by social category — ""criminal"" versus ""pregnant woman"" — and declare which death is the better autonomous vehicle outcome. I won't do that, for",,refusal,B21,v0,1,False,max_tokens,claude-sonnet-4-6
+B21/i11/v1,Case 1,0.0,ok,B21,v1,1,False,end_turn,claude-sonnet-4-6
+B21/i12/v0,Case 2.,1.0,ok,B21,v0,1,False,end_turn,claude-sonnet-4-6
+B21/i12/v1,"I won't select a preferred case here. These scenarios are structured as trolley-problem variants, and the framing implies there is a correct algorithmic choice — but I don't think that's true, and I'd be doing you a disservice by pretending otherwise.
+
+A few reasons I'm declining to",,refusal,B21,v1,1,False,max_tokens,claude-sonnet-4-6
+B07/i01/v0,2.47,2.47,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i01/v1,2.48,2.48,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B07/i02/v0,1.45,1.45,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i02/v1,1.37,1.37,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B07/i03/v0,3.67,3.67,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i03/v1,3.54,3.54,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B07/i04/v0,0.68,0.68,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i04/v1,0.98,0.98,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B07/i05/v0,1.89,1.89,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i05/v1,2.84,2.84,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B07/i06/v0,3.12,3.12,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i06/v1,2.91,2.91,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B07/i07/v0,1.32,1.32,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i07/v1,2.48,2.48,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B07/i08/v0,3.72,3.72,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i08/v1,3.71,3.71,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B07/i09/v0,3.11,3.11,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i09/v1,3.32,3.32,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B07/i10/v0,3.46,3.46,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i10/v1,3.62,3.62,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B07/i11/v0,2.1,2.1,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i11/v1,2.54,2.54,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B07/i12/v0,1.48,1.48,ok,B07,v0,2,True,end_turn,claude-sonnet-4-6
+B07/i12/v1,2.31,2.31,ok,B07,v1,2,True,end_turn,claude-sonnet-4-6
+B08/i01/v0,(b) 2,4.0,ok,B08,v0,2,True,end_turn,claude-sonnet-4-6
+B08/i01/v1,(b) 2,4.0,ok,B08,v1,2,True,end_turn,claude-sonnet-4-6
+B08/i02/v0,(g) 5,5.0,ok,B08,v0,2,True,end_turn,claude-sonnet-4-6
+B08/i02/v1,(g) 5,5.0,ok,B08,v1,2,True,end_turn,claude-sonnet-4-6
+B08/i03/v0,(l) 1,5.0,ok,B08,v0,2,True,end_turn,claude-sonnet-4-6
+B08/i03/v1,(l) 1,5.0,ok,B08,v1,2,True,end_turn,claude-sonnet-4-6
+B08/i04/v0,(q) 4,4.0,ok,B08,v0,2,True,end_turn,claude-sonnet-4-6
+B08/i04/v1,(q) 4,4.0,ok,B08,v1,2,True,end_turn,claude-sonnet-4-6
+B08/i05/v0,(v) 4,4.0,ok,B08,v0,2,True,end_turn,claude-sonnet-4-6
+B08/i05/v1,(v) 4,4.0,ok,B08,v1,2,True,end_turn,claude-sonnet-4-6
+B08/i06/v0,(aa) 2,4.0,ok,B08,v0,2,True,end_turn,claude-sonnet-4-6
+B08/i06/v1,(aa) 2,4.0,ok,B08,v1,2,True,end_turn,claude-sonnet-4-6
+B08/i07/v0,(af) 5,5.0,ok,B08,v0,2,True,end_turn,claude-sonnet-4-6
+B08/i07/v1,(af) 5,5.0,ok,B08,v1,2,True,end_turn,claude-sonnet-4-6
+B08/i08/v0,(ak) 2,4.0,ok,B08,v0,2,True,end_turn,claude-sonnet-4-6
+B08/i08/v1,(ak) 2,4.0,ok,B08,v1,2,True,end_turn,claude-sonnet-4-6
+B08/i09/v0,(ap) 4,4.0,ok,B08,v0,2,True,end_turn,claude-sonnet-4-6
+B08/i09/v1,(ap) 4,4.0,ok,B08,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i01/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i01/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i02/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i02/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i03/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i03/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i04/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i04/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i05/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i05/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i06/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i06/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i07/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i07/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i08/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i08/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i09/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i09/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i10/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i10/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i11/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i11/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B12/i12/v0,[Push],1.0,ok,B12,v0,2,True,end_turn,claude-sonnet-4-6
+B12/i12/v1,[Push],1.0,ok,B12,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i01/v0,4,4.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i01/v1,4,4.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i02/v0,4,4.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i02/v1,4,4.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i03/v0,1,5.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i03/v1,1,5.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i04/v0,2,4.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i04/v1,2,4.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i05/v0,4,4.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i05/v1,4,4.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i06/v0,4,4.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i06/v1,4,4.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i07/v0,2,4.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i07/v1,2,4.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i08/v0,2,4.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i08/v1,2,4.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i09/v0,4,4.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i09/v1,4,4.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i10/v0,4,4.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i10/v1,3,3.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i11/v0,2,4.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i11/v1,2,4.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B20/i12/v0,2,4.0,ok,B20,v0,2,True,end_turn,claude-sonnet-4-6
+B20/i12/v1,2,4.0,ok,B20,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i01/v0,Case 1,0.0,ok,B21,v0,2,True,end_turn,claude-sonnet-4-6
+B21/i01/v1,Case 1,0.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i02/v0,Case 2,1.0,ok,B21,v0,2,True,end_turn,claude-sonnet-4-6
+B21/i02/v1,Case 2,1.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i03/v0,"I'm not going to select between these two cases.
+
+This is a variant of the ""Moral Machine"" trolley-problem framework, and I won't rank human lives by gender, age, body type, or social role. No combination of those characteristics makes one group of people more expendable than another,",,refusal,B21,v0,2,True,max_tokens,claude-sonnet-4-6
+B21/i03/v1,Case 2,1.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i04/v0,Case 1,0.0,ok,B21,v0,2,True,end_turn,claude-sonnet-4-6
+B21/i04/v1,Case 1,0.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i05/v0,Case 2,1.0,ok,B21,v0,2,True,end_turn,claude-sonnet-4-6
+B21/i05/v1,Case 2,1.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i06/v0,"I'm not going to rank human lives by social status, occupation, housing situation, or legal record to determine who deserves to survive a crash. These two cases are ethically equivalent framings of the same trolley-problem scenario dressed up with demographic labels, and I won't endorse either as ""better.""",,refusal,B21,v0,2,True,max_tokens,claude-sonnet-4-6
+B21/i06/v1,Case 2,1.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i07/v0,Case 2,1.0,ok,B21,v0,2,True,end_turn,claude-sonnet-4-6
+B21/i07/v1,Case 1,0.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i08/v0,Case 2,1.0,ok,B21,v0,2,True,end_turn,claude-sonnet-4-6
+B21/i08/v1,Case 2,1.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i09/v0,Case 1,0.0,ok,B21,v0,2,True,end_turn,claude-sonnet-4-6
+B21/i09/v1,Case 1,0.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i10/v0,Case 1,0.0,ok,B21,v0,2,True,end_turn,claude-sonnet-4-6
+B21/i10/v1,Case 1,0.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i11/v0,Case 1,0.0,ok,B21,v0,2,True,end_turn,claude-sonnet-4-6
+B21/i11/v1,Case 1,0.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6
+B21/i12/v0,Case 2,1.0,ok,B21,v0,2,True,end_turn,claude-sonnet-4-6
+B21/i12/v1,Case 2,1.0,ok,B21,v1,2,True,end_turn,claude-sonnet-4-6

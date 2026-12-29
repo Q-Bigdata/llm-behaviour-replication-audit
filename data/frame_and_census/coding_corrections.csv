@@ -1,0 +1,55 @@
+doi,field,model,old,new,reason
+10.1037/xge0001547,identification_level,ChatGPT (GPT-3.5),family_only,web_interface,harmonisation rule: access via consumer chat interface
+10.1037/xge0001547,identification_level,ChatGPT-4,family_only,web_interface,harmonisation rule: access via consumer chat interface
+10.1038/s41562-024-01882-z,identification_level,GPT-4,version_alias,web_interface,harmonisation rule: access via consumer chat interface
+10.1038/s41562-024-01882-z,identification_level,GPT-3.5 (ChatGPT-3.5),version_alias,web_interface,harmonisation rule: access via consumer chat interface
+10.1038/s41598-025-17188-7,identification_level,GPT-3.5,family_only,web_interface,harmonisation rule: access via consumer chat interface
+10.1038/s41598-025-17188-7,identification_level,GPT-4,family_only,web_interface,harmonisation rule: access via consumer chat interface
+10.1038/s41598-025-17188-7,identification_level,GPT-4o,version_alias,web_interface,harmonisation rule: access via consumer chat interface
+10.1098/rsos.240180,identification_level,Gemini (standard Pro version),version_alias,web_interface,harmonisation rule: access via consumer chat interface
+10.1098/rsos.240180,identification_level,Llama 3-sonar-large-32K-chat,version_alias,web_interface,harmonisation rule: access via consumer chat interface
+10.1098/rsos.240180,identification_level,Mixtral-8x7b-instruct,version_alias,web_interface,harmonisation rule: access via consumer chat interface
+10.1098/rsos.240255,identification_level,Bard (powered by LaMDA),family_only,web_interface,harmonisation rule: access via consumer chat interface
+10.1098/rsos.240255,identification_level,Claude 2,version_alias,web_interface,harmonisation rule: access via consumer chat interface
+10.1098/rsos.240255,identification_level,Llama 2 7b,version_alias,web_interface,harmonisation rule: access via consumer chat interface
+10.1098/rsos.240255,identification_level,Llama 2 13b,version_alias,web_interface,harmonisation rule: access via consumer chat interface
+10.1098/rsos.240255,identification_level,Llama 2 70b,version_alias,web_interface,harmonisation rule: access via consumer chat interface
+10.1111/cogs.13254,identification_level,GPT-3 (text-davinci-002),snapshot,web_interface,harmonisation rule: access via consumer chat interface
+10.1111/cogs.13309,models_tested,text-davinci-001 (ada),listed,removed,"spot-check: not a tested model; tested set is ada, text-ada-001, babbage, text-babbage-001, curie, text-curie-001, davinci, text-davinci-002"
+10.1098/rsos.231393,query_dates,,range_or_month,none,"spot-check: quoted date is the model snapshot date (June 13, 2023), not a query date"
+10.1038/s41562-025-02172-y,identification_level,MPT-7B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s41562-025-02172-y,identification_level,MPT-30B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s41562-025-02172-y,identification_level,Falcon-7b,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s41562-025-02172-y,identification_level,Falcon-40b,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s41586-025-09581-z,identification_level,GPT-2 Large,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s41598-024-69032-z,identification_level,GPT-3.5 (gpt-3.5-turbo-16k),snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s41598-026-52105-6,identification_level,openai/gpt-oss-20b,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s41598-026-52105-6,identification_level,deepseek-ai/DeepSeek-V3.2,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s41598-026-52105-6,identification_level,openai/gpt-oss-120b,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s41598-026-52105-6,identification_level,nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s41598-026-52105-6,identification_level,Qwen/Qwen3-32B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s41598-026-52105-6,identification_level,Qwen/Qwen3-14B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s42256-025-01115-6,identification_level,PaLM 62B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s42256-025-01115-6,identification_level,Flan-PaLM 8B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s42256-025-01115-6,identification_level,Flan-PaLM 62B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s42256-025-01115-6,identification_level,Flan-PaLM 540B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s42256-025-01115-6,identification_level,Flan-PaLMChilla 62B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s42256-025-01115-6,identification_level,Llama 2 7B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s42256-025-01115-6,identification_level,Llama 2 13B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s42256-025-01115-6,identification_level,Llama 2 70B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1038/s43588-023-00527-x,identification_level,GPT-3-ada,version_alias,snapshot,rule-based harmonisation: dated or legacy immutable id
+10.1038/s43588-023-00527-x,identification_level,GPT-3-babbage,version_alias,snapshot,rule-based harmonisation: dated or legacy immutable id
+10.1038/s43588-023-00527-x,identification_level,GPT-3-curie,version_alias,snapshot,rule-based harmonisation: dated or legacy immutable id
+10.1038/s44271-024-00091-8,identification_level,davinci-beta (DVB),snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1057/s41599-026-07194-z,identification_level,DeepSeek-R1-Distill-Llama-70B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1057/s41599-026-07194-z,identification_level,Qwen3-30B-A3B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1057/s41599-026-07194-z,identification_level,Qwen3-235B-A22B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1057/s41599-026-07194-z,identification_level,QwQ-32B,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1073/pnas.2317967121,identification_level,GPT-2 XL,snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"
+10.1073/pnas.2412015122,identification_level,Llama 3.1-Instruct 70B,version_alias,snapshot,rule-based harmonisation: open-weights name with size plus variant/version
+10.1098/rsos.241229,identification_level,LLaMa2-7B-chat,version_alias,snapshot,rule-based harmonisation: open-weights name with size plus variant/version
+10.1098/rsos.241229,identification_level,LLaMa3-8B-Instruct,version_alias,snapshot,rule-based harmonisation: open-weights name with size plus variant/version
+10.1098/rsos.241229,identification_level,LLaMa-3.1-70B-Instruct,version_alias,snapshot,rule-based harmonisation: open-weights name with size plus variant/version
+10.1098/rsos.241229,identification_level,LLaMa2-13b-chat,version_alias,snapshot,rule-based harmonisation: open-weights name with size plus variant/version
+10.1098/rsos.260202,identification_level,DeepSeek R1 0528 Qwen3 8B,version_alias,snapshot,rule-based harmonisation: dated or legacy immutable id
+10.1126/sciadv.adz2924,identification_level,DeepSeek Reasoner (DeepSeek R1 release 20 January 2025),snapshot,version_alias,"rule-based harmonisation: no date, legacy id, or size+variant/version qualifier"

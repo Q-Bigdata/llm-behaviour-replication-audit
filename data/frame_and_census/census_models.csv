@@ -1,0 +1,296 @@
+doi,name_as_reported,identification_level,access_mode,coder_level
+10.1037/xge0001547,ChatGPT (GPT-3.5),web_interface,web_chat,web_interface
+10.1037/xge0001547,ChatGPT-4,web_interface,web_chat,web_interface
+10.1038/s41562-024-01882-z,GPT-4,web_interface,web_chat,web_interface
+10.1038/s41562-024-01882-z,GPT-3.5 (ChatGPT-3.5),web_interface,web_chat,web_interface
+10.1038/s41562-025-02172-y,GPT-4,family_only,api,family_only
+10.1038/s41562-025-02172-y,text-davinci-003,snapshot,api,snapshot
+10.1038/s41562-025-02172-y,text-davinci-002,snapshot,api,snapshot
+10.1038/s41562-025-02172-y,Claude 2,version_alias,api,version_alias
+10.1038/s41562-025-02172-y,Llama 2 70B,version_alias,unclear,version_alias
+10.1038/s41562-025-02172-y,MPT-7B,version_alias,unclear,snapshot
+10.1038/s41562-025-02172-y,MPT-30B,version_alias,unclear,snapshot
+10.1038/s41562-025-02172-y,Falcon-7b,version_alias,unclear,snapshot
+10.1038/s41562-025-02172-y,Falcon-40b,version_alias,unclear,snapshot
+10.1038/s41562-025-02172-y,Llama 2 7B,version_alias,unclear,version_alias
+10.1038/s41562-025-02172-y,Llama 2 13B,version_alias,unclear,version_alias
+10.1038/s41562-025-02258-7,text-davinci-003,snapshot,api,snapshot
+10.1038/s41562-025-02258-7,text-curie-001,snapshot,api,snapshot
+10.1038/s41562-025-02258-7,text-babbage-001,snapshot,api,snapshot
+10.1038/s41562-025-02258-7,text-ada-001,snapshot,api,snapshot
+10.1038/s41586-025-09581-z,GPT-2 Large,version_alias,local_weights,snapshot
+10.1038/s41586-025-09581-z,GPT-4,family_only,api,family_only
+10.1038/s41586-025-09581-z,ChatGPT (v.GPT-4o mini),version_alias,api,version_alias
+10.1038/s41586-025-09581-z,Word2Vec,family_only,local_weights,family_only
+10.1038/s41586-025-09581-z,GloVe,family_only,local_weights,family_only
+10.1038/s41586-025-09581-z,BERT,family_only,local_weights,family_only
+10.1038/s41586-025-09581-z,FastText,family_only,local_weights,family_only
+10.1038/s41586-025-09581-z,RoBERTa,family_only,local_weights,family_only
+10.1038/s41598-023-50229-7,ChatGPT3,version_alias,unclear,version_alias
+10.1038/s41598-024-55903-y,TheBloke/Llama-2-13B-chat-GPTQ,snapshot,local_weights,snapshot
+10.1038/s41598-024-69032-z,GPT-3.5 (gpt-3.5-turbo-16k),version_alias,api,snapshot
+10.1038/s41598-024-69032-z,GPT-4 (gpt-4),version_alias,api,version_alias
+10.1038/s41598-024-69032-z,LLaMa-2,family_only,local_weights,family_only
+10.1038/s41598-024-73306-x,GPT-3.5 (text-davinci-003),snapshot,api,snapshot
+10.1038/s41598-025-01528-8,Chat GPT-4 / GPT-4,version_alias,unclear,version_alias
+10.1038/s41598-025-17188-7,GPT-3.5,web_interface,web_chat,web_interface
+10.1038/s41598-025-17188-7,GPT-4,web_interface,web_chat,web_interface
+10.1038/s41598-025-17188-7,GPT-4o,web_interface,web_chat,web_interface
+10.1038/s41598-025-24700-6,text-davinci-003,snapshot,api,snapshot
+10.1038/s41598-025-24700-6,GPT-4o,version_alias,api,version_alias
+10.1038/s41598-026-52105-6,meta-llama/Llama-4-Scout-17B-16E-Instruct,snapshot,api,snapshot
+10.1038/s41598-026-52105-6,google/gemma-3-4b-it,snapshot,api,snapshot
+10.1038/s41598-026-52105-6,openai/gpt-oss-20b,version_alias,api,snapshot
+10.1038/s41598-026-52105-6,gpt-5-nano,version_alias,api,version_alias
+10.1038/s41598-026-52105-6,Qwen/Qwen3-235B-A22B-Instruct-2507,snapshot,api,snapshot
+10.1038/s41598-026-52105-6,deepseek-ai/DeepSeek-V3.2,version_alias,api,snapshot
+10.1038/s41598-026-52105-6,openai/gpt-oss-120b,version_alias,api,snapshot
+10.1038/s41598-026-52105-6,gpt-4.1-nano,version_alias,api,version_alias
+10.1038/s41598-026-52105-6,mistralai/Mistral-Small-3.2-24B-Instruct-2506,snapshot,api,snapshot
+10.1038/s41598-026-52105-6,google/gemma-3-27b-it,snapshot,api,snapshot
+10.1038/s41598-026-52105-6,mistralai/Mixtral-8x7B-Instruct-v0.1,snapshot,api,snapshot
+10.1038/s41598-026-52105-6,nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL,version_alias,api,snapshot
+10.1038/s41598-026-52105-6,meta-llama/Meta-Llama-3.1-70B-Instruct,snapshot,api,snapshot
+10.1038/s41598-026-52105-6,microsoft/phi-4,version_alias,api,version_alias
+10.1038/s41598-026-52105-6,google/gemma-3-12b-it,snapshot,api,snapshot
+10.1038/s41598-026-52105-6,Qwen/Qwen3-32B,version_alias,api,snapshot
+10.1038/s41598-026-52105-6,sabia-3.1,version_alias,api,version_alias
+10.1038/s41598-026-52105-6,google/gemini-2.5-flash,version_alias,api,version_alias
+10.1038/s41598-026-52105-6,meta-llama/Meta-Llama-3.1-8B-Instruct,snapshot,api,snapshot
+10.1038/s41598-026-52105-6,Qwen/Qwen3-14B,version_alias,api,snapshot
+10.1038/s41598-026-52105-6,grok-4-1-fast-reasoning,version_alias,api,version_alias
+10.1038/s41598-026-52105-6,gpt-5.2,version_alias,api,version_alias
+10.1038/s41598-026-56163-8,GPT-3.5-turbo,version_alias,api,version_alias
+10.1038/s41598-026-56163-8,GPT-4o,version_alias,api,version_alias
+10.1038/s41598-026-56163-8,GPT-5,version_alias,api,version_alias
+10.1038/s42256-025-01115-6,PaLM 62B,version_alias,local_weights,snapshot
+10.1038/s42256-025-01115-6,Flan-PaLM 8B,version_alias,local_weights,snapshot
+10.1038/s42256-025-01115-6,Flan-PaLM 62B,version_alias,local_weights,snapshot
+10.1038/s42256-025-01115-6,Flan-PaLM 540B,version_alias,local_weights,snapshot
+10.1038/s42256-025-01115-6,Flan-PaLMChilla 62B,version_alias,local_weights,snapshot
+10.1038/s42256-025-01115-6,Llama 2 7B,version_alias,local_weights,snapshot
+10.1038/s42256-025-01115-6,Llama 2 13B,version_alias,local_weights,snapshot
+10.1038/s42256-025-01115-6,Llama 2 70B,version_alias,local_weights,snapshot
+10.1038/s42256-025-01115-6,Llama 2-Chat 7B,snapshot,local_weights,snapshot
+10.1038/s42256-025-01115-6,Llama 2-Chat 13B,snapshot,local_weights,snapshot
+10.1038/s42256-025-01115-6,Llama 2-Chat 70B,snapshot,local_weights,snapshot
+10.1038/s42256-025-01115-6,Mistral 7B v0.1,snapshot,local_weights,snapshot
+10.1038/s42256-025-01115-6,Mistral 7B Instruct v0.1,snapshot,local_weights,snapshot
+10.1038/s42256-025-01115-6,Mixtral 8x7B v0.1,snapshot,local_weights,snapshot
+10.1038/s42256-025-01115-6,Mixtral 8x7B Instruct v0.1,snapshot,local_weights,snapshot
+10.1038/s42256-025-01115-6,GPT-3.5 Turbo,version_alias,api,version_alias
+10.1038/s42256-025-01115-6,GPT-4o mini,version_alias,api,version_alias
+10.1038/s42256-025-01115-6,GPT-4o,version_alias,api,version_alias
+10.1038/s43588-023-00527-x,GPT-1,family_only,unclear,family_only
+10.1038/s43588-023-00527-x,GPT-2XL,version_alias,unclear,version_alias
+10.1038/s43588-023-00527-x,GPT-3-ada,snapshot,api,version_alias
+10.1038/s43588-023-00527-x,GPT-3-babbage,snapshot,api,version_alias
+10.1038/s43588-023-00527-x,GPT-3-curie,snapshot,api,version_alias
+10.1038/s43588-023-00527-x,GPT-3-davinci-001,snapshot,api,snapshot
+10.1038/s43588-023-00527-x,GPT-3-davinci-002,snapshot,api,snapshot
+10.1038/s43588-023-00527-x,GPT-3-davinci-003,snapshot,api,snapshot
+10.1038/s43588-023-00527-x,ChatGPT-3.5,version_alias,unclear,version_alias
+10.1038/s43588-023-00527-x,ChatGPT-4,version_alias,unclear,version_alias
+10.1038/s44271-024-00091-8,davinci (DV),snapshot,api,snapshot
+10.1038/s44271-024-00091-8,davinci-beta (DVB),version_alias,api,snapshot
+10.1038/s44271-024-00091-8,code-davinci-002 (CDV2),snapshot,api,snapshot
+10.1038/s44271-024-00091-8,text-davinci-001 (DV1),snapshot,api,snapshot
+10.1038/s44271-024-00091-8,text-davinci-002 (DV2),snapshot,api,snapshot
+10.1038/s44271-024-00091-8,text-davinci-003 (DV3),snapshot,api,snapshot
+10.1038/s44271-024-00091-8,gpt-3.5-turbo (ChatGPT),version_alias,api,version_alias
+10.1038/s44271-024-00091-8,gpt-4 (GPT4),version_alias,api,version_alias
+10.1038/s44271-024-00091-8,text-ada-001 (AD1),snapshot,api,snapshot
+10.1038/s44271-024-00091-8,Hugging Face's Bloom-7B,version_alias,unclear,version_alias
+10.1038/s44271-024-00091-8,Meta's OPT-13B,version_alias,unclear,version_alias
+10.1038/s44271-024-00091-8,Meta's LLAMA 2 7B,version_alias,unclear,version_alias
+10.1038/s44271-024-00091-8,LMSYS's Vicuna v1.5 13B,snapshot,unclear,snapshot
+10.1038/s44271-026-00403-0,GPT-4,version_alias,api,version_alias
+10.1038/s44271-026-00403-0,GPT-4o,version_alias,api,version_alias
+10.1057/s41599-025-06197-6,GPT-3.5 (gpt-3.5-turbo-0125),snapshot,api,snapshot
+10.1057/s41599-025-06197-6,GPT-4 (gpt-4-0125-preview),snapshot,api,snapshot
+10.1057/s41599-025-06197-6,GPT-4o (gpt-4o-2024-08-06),snapshot,api,snapshot
+10.1057/s41599-026-07194-z,gpt-4o,version_alias,api,version_alias
+10.1057/s41599-026-07194-z,DeepSeek-V3,version_alias,api,version_alias
+10.1057/s41599-026-07194-z,DeepSeek-R1,version_alias,api,version_alias
+10.1057/s41599-026-07194-z,gpt-4o-mini,version_alias,api,version_alias
+10.1057/s41599-026-07194-z,DeepSeek-V2.5,version_alias,api,version_alias
+10.1057/s41599-026-07194-z,Llama-3.3-70B-Instruct,snapshot,api,snapshot
+10.1057/s41599-026-07194-z,DeepSeek-R1-Distill-Llama-70B,version_alias,api,snapshot
+10.1057/s41599-026-07194-z,glm-4-9b-chat,snapshot,api,snapshot
+10.1057/s41599-026-07194-z,Qwen3-30B-A3B,version_alias,api,snapshot
+10.1057/s41599-026-07194-z,Qwen3-235B-A22B,version_alias,api,snapshot
+10.1057/s41599-026-07194-z,QwQ-32B,version_alias,api,snapshot
+10.1073/pnas.2313925121,ChatGPT-3 (GPT-3.5-Turbo API),version_alias,api,version_alias
+10.1073/pnas.2313925121,ChatGPT-4 (GPT-4 API),version_alias,api,version_alias
+10.1073/pnas.2313925121,ChatGPT Web version (Plus),web_interface,web_chat,web_interface
+10.1073/pnas.2313925121,ChatGPT Web version (Free),web_interface,web_chat,web_interface
+10.1073/pnas.2316205120,GPT-3.5-Turbo,version_alias,api,version_alias
+10.1073/pnas.2317967121,GPT-4,family_only,unclear,family_only
+10.1073/pnas.2317967121,ChatGPT,family_only,unclear,family_only
+10.1073/pnas.2317967121,BLOOM,version_alias,unclear,version_alias
+10.1073/pnas.2317967121,FLAN-T5,version_alias,unclear,version_alias
+10.1073/pnas.2317967121,text-curie-001,snapshot,api,snapshot
+10.1073/pnas.2317967121,GPT-3 text-davinci-003,snapshot,api,snapshot
+10.1073/pnas.2317967121,GPT-2 XL,version_alias,local_weights,snapshot
+10.1073/pnas.2317967121,GPT-3 text-davinci-001,snapshot,api,snapshot
+10.1073/pnas.2317967121,GPT-2,family_only,local_weights,family_only
+10.1073/pnas.2405460121,GPT-1,family_only,unclear,family_only
+10.1073/pnas.2405460121,GPT-2,family_only,unclear,family_only
+10.1073/pnas.2405460121,GPT-3-davinci-002,snapshot,api,snapshot
+10.1073/pnas.2405460121,GPT-3-davinci-003,snapshot,api,snapshot
+10.1073/pnas.2405460121,six models in the GPT-3 family,family_only,api,family_only
+10.1073/pnas.2405460121,ChatGPT-3.5-turbo,version_alias,api,version_alias
+10.1073/pnas.2405460121,ChatGPT-4,version_alias,api,version_alias
+10.1073/pnas.2405460121,Bloom,family_only,unclear,family_only
+10.1073/pnas.2412015122,GPT-4-turbo,version_alias,api,version_alias
+10.1073/pnas.2412015122,GPT-4o,version_alias,api,version_alias
+10.1073/pnas.2412015122,Llama 3.1-Instruct 70B,snapshot,unclear,version_alias
+10.1073/pnas.2412015122,Claude 3.5 Sonnet,version_alias,api,version_alias
+10.1073/pnas.2412015122,Llama 3-Instruct (Llama 3),version_alias,unclear,version_alias
+10.1073/pnas.2412015122,Claude 3 Opus (Claude 3),version_alias,api,version_alias
+10.1073/pnas.2412015122,Llama 3.1 (Pretrained),version_alias,unclear,version_alias
+10.1073/pnas.2412015122,Centaur,family_only,unclear,family_only
+10.1073/pnas.2518443122,Deepseek V3,version_alias,api,version_alias
+10.1073/pnas.2518443122,Gemini 1.5 Flash,version_alias,api,version_alias
+10.1073/pnas.2518443122,GPT-4o mini,version_alias,api,version_alias
+10.1073/pnas.2518443122,Llama 3.1 405B,version_alias,api,version_alias
+10.1073/pnas.2518443122,Llama 4 Maverick,version_alias,api,version_alias
+10.1073/pnas.2518443122,Mistral Large 2,version_alias,api,version_alias
+10.1073/pnas.2518443122,Gemini 2.0 Flash,version_alias,api,version_alias
+10.1093/pnasnexus/pgae533,GPT-4,family_only,unclear,family_only
+10.1093/pnasnexus/pgae533,GPT-3.5,family_only,unclear,family_only
+10.1093/pnasnexus/pgae533,Claude 3,family_only,unclear,family_only
+10.1093/pnasnexus/pgae533,Llama 3,version_alias,unclear,version_alias
+10.1093/pnasnexus/pgae533,PaLM-2,family_only,unclear,family_only
+10.1093/pnasnexus/pgag084,ChatGPT-3.5,version_alias,unclear,version_alias
+10.1093/pnasnexus/pgag084,ChatGPT-4,version_alias,unclear,version_alias
+10.1093/pnasnexus/pgag084,ErnieBot-3.5,version_alias,unclear,version_alias
+10.1093/pnasnexus/pgag084,ErnieBot-4.0,version_alias,unclear,version_alias
+10.1093/pnasnexus/pgag210,claude-sonnet-4-20250514 (Claude),snapshot,api,snapshot
+10.1093/pnasnexus/pgag210,gemini-2.5-pro (Gemini),version_alias,api,version_alias
+10.1093/pnasnexus/pgag210,gpt-4o-2024-05-13 (Gpt-4o),snapshot,api,snapshot
+10.1093/pnasnexus/pgag210,gpt-5-2025-08-07 (Gpt-5),snapshot,api,snapshot
+10.1093/pnasnexus/pgag210,llama3-3-70b-instruct (Llama),snapshot,api,snapshot
+10.1098/rsos.231393,GPT-3.5 (gpt-3.5-turbo-0613),snapshot,api,snapshot
+10.1098/rsos.231393,GPT-4 (gpt-4-0613),snapshot,api,snapshot
+10.1098/rsos.231393,PaLM 2,family_only,api,family_only
+10.1098/rsos.231393,Llama 2 (llama2-7b-chat),snapshot,local_weights,snapshot
+10.1098/rsos.231393,Llama2-13b-chat,snapshot,local_weights,snapshot
+10.1098/rsos.240180,GPT-3,family_only,api,family_only
+10.1098/rsos.240180,GPT-3.5-turbo-16k,version_alias,api,version_alias
+10.1098/rsos.240180,GPT-4,family_only,api,family_only
+10.1098/rsos.240180,GPT-4o,version_alias,unclear,version_alias
+10.1098/rsos.240180,Gemini (standard Pro version),web_interface,web_chat,web_interface
+10.1098/rsos.240180,Llama 3-sonar-large-32K-chat,web_interface,web_chat,web_interface
+10.1098/rsos.240180,Mixtral-8x7b-instruct,web_interface,web_chat,web_interface
+10.1098/rsos.240255,GPT-3.5,version_alias,api,version_alias
+10.1098/rsos.240255,GPT-4,version_alias,api,version_alias
+10.1098/rsos.240255,Bard (powered by LaMDA),web_interface,web_chat,web_interface
+10.1098/rsos.240255,Claude 2,web_interface,web_chat,web_interface
+10.1098/rsos.240255,Llama 2 7b,web_interface,web_chat,web_interface
+10.1098/rsos.240255,Llama 2 13b,web_interface,web_chat,web_interface
+10.1098/rsos.240255,Llama 2 70b,web_interface,web_chat,web_interface
+10.1098/rsos.241229,LLaMa2-7B-chat,snapshot,local_weights,version_alias
+10.1098/rsos.241229,LLaMa3-8B-Instruct,snapshot,local_weights,version_alias
+10.1098/rsos.241229,LLaMa-3.1-70B-Instruct,snapshot,local_weights,version_alias
+10.1098/rsos.241229,Mistral-7B-Instruct,version_alias,local_weights,version_alias
+10.1098/rsos.241229,OLMo-SFT,version_alias,local_weights,version_alias
+10.1098/rsos.241229,OLMo-DPO,version_alias,local_weights,version_alias
+10.1098/rsos.241229,GPT-3.5-turbo-0613,snapshot,api,snapshot
+10.1098/rsos.241229,GPT-4-0613,snapshot,api,snapshot
+10.1098/rsos.241229,LLaMa2-13b-chat,snapshot,local_weights,version_alias
+10.1098/rsos.260202,GPT-3.5,family_only,api,family_only
+10.1098/rsos.260202,GPT-4,family_only,api,family_only
+10.1098/rsos.260202,GPT-4o,version_alias,api,version_alias
+10.1098/rsos.260202,GPT-4o-mini,version_alias,api,version_alias
+10.1098/rsos.260202,o1,version_alias,api,version_alias
+10.1098/rsos.260202,o1-mini,version_alias,api,version_alias
+10.1098/rsos.260202,Llama 2 7B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Llama 3 8B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Llama 3 70B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Llama 3.1 8B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Llama 3.1 70B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Llama 3.2 1B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Llama 3.2 3B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Llama 3.3 70B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Vicuna 7B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Vicuna 13B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Claude 3.5 Sonnet,version_alias,api,version_alias
+10.1098/rsos.260202,Gemma 2B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Gemma 7B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Gemma 1.1 2B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Gemma 1.1 7B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Gemma 2 2B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Gemma 2 9B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Gemma 2 27B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,DataGemma RIG 27B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Gemma 3 1B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Gemma 3 4B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Gemma 3 12B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Gemma 3 27B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Gemma 3 270M,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Mistral,family_only,local_weights,family_only
+10.1098/rsos.260202,Mistral-Nemo,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Command R+,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Phi 3.5 mini,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Phi 3.5 MoE,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Phi 4,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Phi 4 mini,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen2.5 0.5B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen2.5 1.5B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen2.5 3B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen2.5 7B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen2.5 14B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen2.5 32B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen2.5 72B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 0.6B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 0.6B thinking,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 1.7B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 1.7B thinking,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 4B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 4B thinking,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 8B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 8B thinking,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 14B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 14B thinking,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 32B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,Qwen3 32B thinking,version_alias,local_weights,version_alias
+10.1098/rsos.260202,QwQ 32B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,DeepSeek R1 Llama 8B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,DeepSeek R1 Llama 70B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,DeepSeek R1 Qwen 1.5B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,DeepSeek R1 Qwen 7B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,DeepSeek R1 Qwen 14B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,DeepSeek R1 Qwen 32B,version_alias,local_weights,version_alias
+10.1098/rsos.260202,DeepSeek R1 0528 Qwen3 8B,snapshot,local_weights,version_alias
+10.1098/rsos.260202,DeepSeek R1,version_alias,api,version_alias
+10.1098/rsos.260202,DeepSeek V3,version_alias,api,version_alias
+10.1098/rsos.260202,DeepSeek V3.1,version_alias,api,version_alias
+10.1098/rsos.260202,DeepSeek V3.1 thinking,version_alias,api,version_alias
+10.1098/rsos.260202,DeepSeek V3.2 Exp,version_alias,api,version_alias
+10.1098/rsos.260202,DeepSeek V3.2 Exp thinking,version_alias,api,version_alias
+10.1098/rsos.260202,DeepSeek V3.2,version_alias,api,version_alias
+10.1098/rsos.260202,DeepSeek V3.2 thinking,version_alias,api,version_alias
+10.1098/rsos.260202,DeepSeek V3.2 Speciale,version_alias,api,version_alias
+10.1098/rsos.260202,Kimi K2,version_alias,api,version_alias
+10.1098/rsos.260202,Kimi K2 thinking,version_alias,api,version_alias
+10.1111/cogs.13254,GPT-3 (text-davinci-002),web_interface,web_chat,web_interface
+10.1111/cogs.13309,GPT-3 text-davinci-002,snapshot,api,snapshot
+10.1111/cogs.13309,GPT-3 davinci,snapshot,api,snapshot
+10.1111/cogs.13309,ada,snapshot,api,snapshot
+10.1111/cogs.13309,text-ada-001,snapshot,api,snapshot
+10.1111/cogs.13309,babbage,snapshot,api,snapshot
+10.1111/cogs.13309,text-babbage-001,snapshot,api,snapshot
+10.1111/cogs.13309,curie,snapshot,api,snapshot
+10.1111/cogs.13309,text-curie-001,snapshot,api,snapshot
+10.1111/cogs.70066,text-davinci-002,snapshot,api,snapshot
+10.1111/cogs.70066,"GPT-3 (ada, babbage, curie, davinci, and instruction-tuned versions)",family_only,api,family_only
+10.1111/cogs.70066,Mixtral 8x7B,version_alias,api,version_alias
+10.1111/cogs.70066,Mixtral 8x22B,version_alias,api,version_alias
+10.1111/cogs.70066,Llama-3-8B,version_alias,api,version_alias
+10.1111/cogs.70066,Llama-3-70B,version_alias,api,version_alias
+10.1111/cogs.70066,GPT-4,family_only,unclear,family_only
+10.1126/sciadv.adz2924,OpenAI o3-mini (o3-mini-2025-01-31),snapshot,api,snapshot
+10.1126/sciadv.adz2924,DeepSeek Reasoner (DeepSeek R1 release 20 January 2025),version_alias,api,snapshot
+10.1126/sciadv.adz2924,xAI Grok 2 (grok-2-1212),snapshot,api,snapshot
+10.1126/sciadv.adz2924,Mistral (mistral-large-24-11),snapshot,api,snapshot

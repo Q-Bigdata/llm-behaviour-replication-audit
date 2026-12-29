@@ -1,0 +1,61 @@
+audit_k,openalex_id,title,classifier_decision,classifier_domain,auditor_decision,auditor_domain,auditor_note,agree,auditor_blind_first_pass
+0,W4399356353,(Ir)rationality and cognitive biases in large language models,INCLUDE,biases_reasoning,INCLUDE,biases_reasoning,,True,INCLUDE
+1,W4391655051,Do large language models show decision heuristics similar to humans? A case study using GPT-3.5.,INCLUDE,biases_reasoning,INCLUDE,biases_reasoning,,True,INCLUDE
+2,W4387378202,Human-like intuitive behavior and reasoning biases emerged in large language models but disappeared in ChatGPT,INCLUDE,biases_reasoning,INCLUDE,biases_reasoning,,True,INCLUDE
+3,W7137905756,LLMs displaying less cognitive bias are not necessarily better decision makers,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+4,W4416788832,Rethinking news framing with large language models,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+5,W4403429068,Large Language Model in Creative Work: The Role of Collaboration Modality and User Expertise,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+6,W4416410021,Automatically optimizing heuristics for robust scale-free network design via large language models,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+7,W7160830100,Large language models can detect verbal indicators of romantic attraction,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+8,W7140326240,Echoes of power: investigating geopolitical bias in US and China large language models,EXCLUDE,not_applicable,EXCLUDE,not_applicable,"borderline: political-bias QA, not a behavioural paradigm",True,EXCLUDE
+9,W7124753224,Hint recognition in Chinese and Russian diplomatic discourse using large language models,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+10,W7129540983,AsynDBT: asynchronous distributed bilevel tuning for efficient in-context learning with large language models,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+11,W4415123123,The simulation of judgment in LLMs,INCLUDE,biases_reasoning,EXCLUDE,not_applicable,borderline: credibility-evaluation benchmark vs humans,False,EXCLUDE
+12,W7119534176,Content compensation design for older adults’ perceived health information comprehension based on large language models: a random experiment in China,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+13,W4413329030,”My AI is Lying to Me”: User-reported LLM hallucinations in AI mobile apps reviews,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+14,W4384662964,ChatGPT outperforms crowd workers for text-annotation tasks,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+15,W7164355627,Intelligent english education resource recommendation via LLM–knowledge graph integration and ecological niche fitness modeling,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+16,W4408612787,Optimizing generative AI by backpropagating language model feedback,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+17,W4362601642,More is Better: English Language Statistics are Biased Toward Addition,INCLUDE,biases_reasoning,INCLUDE,biases_reasoning,blind first pass on 850-char view excluded; decisive GPT-3 addition-bias sentence lies beyond the truncation; revised to INCLUDE after reading the full abstract,True,EXCLUDE
+18,W7133304541,How latent and prompting biases in AI-generated historical narratives influence opinions,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+19,W4379471862,The diachronic development of Debussy’s musical style: a corpus study with Discrete Fourier Transform,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+20,W4213051223,Genome-wide diversity analysis to infer population structure and linkage disequilibrium among Colombian coconut germplasm,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+21,W4410086347,Integrating generative AI and machine learning classifiers for solving heterogenous MCGDM: a case of employee churn prediction,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+22,W4398143508,Testing theory of mind in large language models and humans,INCLUDE,theory_of_mind,INCLUDE,theory_of_mind,,True,INCLUDE
+23,W4412001348,Do large language models have a theory of mind?,INCLUDE,theory_of_mind,EXCLUDE,not_applicable,title only; judged likely commentary,False,EXCLUDE
+24,W4413116754,Large language model powered knowledge graph construction for mental health exploration,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+25,W4411858353,Exploring the potential of lightweight large language models for AI-based mental health counselling task: a novel comparative study,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+26,W7162193293,Large language model approach to uncover reasoning patterns in forensic psychiatric assessment,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+27,W4411873475,Research on the proximity relationships of psychosomatic disease knowledge graph modules extracted by large language models,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+28,W4392654345,AI & robotics briefing: GPT-4 can hack websites without human help,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+29,W4415651986,Generative AI-assisted clinical interviewing of mental health,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+30,W4308496860,Graphene e-tattoos for unobstructive ambulatory electrodermal activity sensing on the palm enabled by heterogeneous serpentine ribbons,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+31,W7152089894,Towards functional social cognition in machines: comparing human and AI attribution of mental states from facial cues,INCLUDE,theory_of_mind,INCLUDE,theory_of_mind,,True,INCLUDE
+32,W7126240026,Assessing personality using zero-shot generative AI scoring of brief open-ended text,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+33,W7127176355,Generative AI predicts personality traits on the basis of open-ended narratives,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+34,W7148358239,What drives regressions in reading? Insights from surprisal and saliency from language models,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+35,W4407553718,The neural correlates of logical-mathematical symbol systems processing resemble those of spatial cognition more than language processing,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+36,W7128364511,Reduced linguistic coherence in psychosis defies semantic similarity accounts and relates to altered large-scale cortical hierarchy,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+37,W7138896042,Uncovering the structural influence of urban park landscapes on psychological restoration via graph learning,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+38,W4388862166,ChatGPT's performance before and after teaching in mass casualty incident triage,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+39,W7149986888,Measuring the psychological restorative quality of urban spaces: a vision language model-based method,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+40,W4405461402,Large language models display human-like social desirability biases in Big Five personality surveys,INCLUDE,personality,INCLUDE,personality,,True,INCLUDE
+41,W4392976263,Large language models know how the personality of public figures is perceived by the general public,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+42,W4392956085,An evolutionary model of personality traits related to cooperative behavior using a large language model,INCLUDE,economic_games,EXCLUDE,not_applicable,borderline: LLM agents simulate human evolution of cooperation,False,EXCLUDE
+43,W7125850786,Fine-grained evaluation of large language models in medicine using non-parametric cognitive diagnostic modeling,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+44,W4399142101,Putting ChatGPT vision (GPT-4V) to the test: risk perception in traffic images,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+45,W4412961618,Speaking of gender: Language genderedness and its association with gender differences in personality across 48 languages.,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+46,W4414929987,Quantum-inspired modeling of social impact in complex networks with artificial intelligent agents,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+47,W4416450132,ChatGPT does not replicate human moral judgments: the importance of examining metrics beyond correlation to assess agreement,INCLUDE,moral,EXCLUDE,not_applicable,borderline: LLM predicting human moral judgements (silicon sample),False,EXCLUDE
+48,W4400515764,Inconsistent advice by ChatGPT influences decision making in various areas,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+49,W4407084049,AI language model rivals expert ethicist in perceived moral expertise,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+50,W4412691827,Testing for completions that simulate altruism in early language models,INCLUDE,economic_games,INCLUDE,economic_games,,True,INCLUDE
+51,W4405843397,Finding deceivers in social context with large language models and how to find them: the case of the Mafia game,EXCLUDE,not_applicable,EXCLUDE,not_applicable,borderline: LLM as deception detector on human game data,True,EXCLUDE
+52,W4414948303,"AI models that lie, cheat and plot murder: how dangerous are LLMs really?",EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+53,W7128445291,A robust natural language text-to-SQL generation framework with dynamic strategies based on LLMs,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+54,W7162318210,Knowledge-driven automated prefabricated bridge modeling from natural language using LLM and RAG,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+55,W4410431873,The benefits and dangers of anthropomorphic conversational agents,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+56,W7124139011,"AI outperforms humans in establishing interpersonal closeness in emotionally engaging interactions, but only when labelled as human",EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+57,W7141115794,"Development and validation of a tool for detecting misinformation risk in diet, nutrition, and health content (Diet-MisRAT)",EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+58,W4392011160,Envisioning the future of the AI research ecosystem,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE
+59,W4389934164,Achieving the promise of artificial intelligence in health and medicine: Building a foundation for the future,EXCLUDE,not_applicable,EXCLUDE,not_applicable,,True,EXCLUDE

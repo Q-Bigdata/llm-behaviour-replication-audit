@@ -1,0 +1,8 @@
+doi,field,new_value,source
+10.1038/s41598-025-17188-7,query_dates,exact,exact query dates in SI Table S4
+10.1038/s44271-026-00403-0,any_snapshot,True,gpt-4-0613 in released raw outputs
+10.1038/s44271-026-00403-0,all_snapshot,True,"single model, gpt-4-0613"
+10.1038/s44271-026-00403-0,query_dates,exact,timestamps in released raw outputs
+10.1073/pnas.2317967121,stimuli_repository,True,OSF vcgs2 holds all data sets
+10.1073/pnas.2317967121,raw_outputs_released,True,OSF vcgs2 holds all LLM responses
+10.1093/pnasnexus/pgae533,any_snapshot,True,gpt-4-0613 in repository records
